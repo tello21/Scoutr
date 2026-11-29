@@ -37,6 +37,7 @@ def build_context(product, qty, country, delivered_now):
     s = product.get("supplier") or {}
     return {
         "product_en": product.get("title_en"),
+        "category": product.get("category"),
         "product_zh": product.get("title_cn"),
         "platform": product.get("platform"),
         "supplier": s.get("name") or s.get("name_cn"),
@@ -77,6 +78,7 @@ def supplier_persona(product, qty):
         "sample_cost_cny": sample_cost,
         "sample_days": 3 if s.get("type") == "factory" else 5,
         "qty": qty,
+        "category": product.get("category"),
     }
 
 
@@ -103,7 +105,7 @@ def _persona_prompt(p):
 - 记住你之前报过的价格和条件，前后保持一致，不要比之前报得更高（除非数量变少）。
 
 说话风格：
-- 只用简体中文回复，像真实的1688/淘宝/京东/拼多多客服：简短、实际，一般 1 到 4 句话，可以用“亲”。
+- 只用简体中文回复，像真实的1688/淘宝/京东/义乌购客服：简短、实际，一般 1 到 4 句话，可以用“亲”。
 - 回答买家的问题，也主动问买家问题（数量、是否印logo、颜色、目的地、包装）。
 - 报价时说清楚数量对应的单价。
 - 不要用 markdown、不要列很长的清单。

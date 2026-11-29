@@ -157,3 +157,12 @@ def test_demo_translator_topics_and_numbers():
     assert "工厂还是贸易公司" in out["zh"] and "CE" in out["zh"] and "海运" in out["zh"]
     reply, _ = M.simulate_supplier_reply([{"role": "buyer", "zh": out["zh"]}], conv["persona"])
     assert "需要跟工厂确认" in reply                                       # certificates: not invented
+
+
+def test_demo_chat_names_the_right_product():
+    from core.catalog import get_product
+    conv = M.new_conversation(get_product("14"), 200, "Germany", "EUR", 5)
+    out, _ = M.translate_outgoing(M.quick_action_text("Ask for quote", 200, "Germany", 1), "polite", conv["context"])
+    assert "这款台灯订200个、发到德国" in out["zh"] and "200 of these desk lamps delivered to Germany" in out["back_en"]
+    reply, _ = M.simulate_supplier_reply([{"role": "buyer", "zh": out["zh"]}], conv["persona"])
+    assert "200个的话单价可以给到¥" in reply

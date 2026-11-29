@@ -341,7 +341,7 @@
   },
   {
     "id": 8,
-    "platform": "Pinduoduo",
+    "platform": "1688",
     "url": "https://detail.1688.com/offer/737253173155.html",
     "title_original": null,
     "title_en": "Padel racket (cage tennis), 18K carbon fiber, manufacturer wholesale",
@@ -381,12 +381,12 @@
       "sales_count": 540,
       "sales_count_type": "orders"
     },
-    "notes_en": "DEMO: listing is actually on 1688 (URL kept), classified as Pinduoduo for the demo. Invented fields: service_scores_5pt, positive_review_pct, sales_count. Real data: price 315 CNY (dropshipping tier from 2 items, used as MOQ), 6 years, repurchase 55% ('Store Turn-Off Rate', mistranslation of 回头率), 'Samsung supply chain' label (mistranslation of 三星供应链, three-star supply chain), quality compliance 100%, brand TIAPAD, 3-day dispatch from Liaocheng, Shandong, shipping from 18 CNY, stock 9,999, 22 per carton, release September 2023. Packaging 52 x 33 x 6 cm, 360 g. seller_type factory from 'manufacturer' in the title. Cross-border export only, markets Europe, South America, Middle East.",
+    "notes_en": "DEMO: Invented fields: service_scores_5pt, positive_review_pct, sales_count. Real data: price 315 CNY (dropshipping tier from 2 items, used as MOQ), 6 years, repurchase 55% ('Store Turn-Off Rate', mistranslation of 回头率), 'Samsung supply chain' label (mistranslation of 三星供应链, three-star supply chain), quality compliance 100%, brand TIAPAD, 3-day dispatch from Liaocheng, Shandong, shipping from 18 CNY, stock 9,999, 22 per carton, release September 2023. Packaging 52 x 33 x 6 cm, 360 g. seller_type factory from 'manufacturer' in the title. Cross-border export only, markets Europe, South America, Middle East.",
     "counterfeit_risk": false
   },
   {
     "id": 9,
-    "platform": "Pinduoduo",
+    "platform": "1688",
     "url": "https://detail.1688.com/offer/1055792148474.html",
     "title_original": null,
     "title_en": "New padel racket P111, carbon fiber, AMASPOR",
@@ -424,12 +424,12 @@
       "sales_count": 35,
       "sales_count_type": "orders"
     },
-    "notes_en": "DEMO: listing is actually on 1688 (URL kept), classified as Pinduoduo for the demo. Same supplier as product 7; invented supplier values kept identical to product 7 (seller_type, service_scores_5pt). Invented fields: moq, seller_type, service_scores_5pt, sales_count. Real data: price 719.10 CNY (same as dropshipping price), black only, 20 in stock, customized processing No and logo printing No, 2 years, repurchase 38.3%, Four-star supply chain label, fulfillment 98.1%, 48-hour dispatch via ZTO, shipping from 0 CNY, 7-day returns, brand Amaishi, origin Dongguan, release May 2026. Weight 360 g from Packaging information.",
+    "notes_en": "DEMO: Same supplier as product 7; invented supplier values kept identical to product 7 (seller_type, service_scores_5pt). Invented fields: moq, seller_type, service_scores_5pt, sales_count. Real data: price 719.10 CNY (same as dropshipping price), black only, 20 in stock, customized processing No and logo printing No, 2 years, repurchase 38.3%, Four-star supply chain label, fulfillment 98.1%, 48-hour dispatch via ZTO, shipping from 0 CNY, 7-day returns, brand Amaishi, origin Dongguan, release May 2026. Weight 360 g from Packaging information.",
     "counterfeit_risk": false
   },
   {
     "id": 10,
-    "platform": "Pinduoduo",
+    "platform": "1688",
     "url": "https://detail.1688.com/offer/1055797484783.html",
     "title_original": null,
     "title_en": "AMASPOR padel racket, 18K carbon fiber, training and competition padel racket",
@@ -467,7 +467,7 @@
       "sales_count": 8,
       "sales_count_type": "orders"
     },
-    "notes_en": "DEMO: listing is actually on 1688 (URL kept), classified as Pinduoduo for the demo. Same supplier as product 7 and product 9. Invented fields: moq, seller_type, service_scores_5pt, sales_count. Real data: price 719.10 CNY, 20 in stock, size 46.5 x 26 (no thickness given, so size_cm null), grip G2, for intermediate to advanced amateurs, customized processing Yes, logo printing No, brand Amaishi, origin Yangzhou, Jiangsu, 48-hour dispatch via ZTO, shipping from 0 CNY, 7-day returns. Weight 360 g from Packaging information; attribute weight 95-100 g is a template error.",
+    "notes_en": "DEMO: Same supplier as product 7 and product 9. Invented fields: moq, seller_type, service_scores_5pt, sales_count. Real data: price 719.10 CNY, 20 in stock, size 46.5 x 26 (no thickness given, so size_cm null), grip G2, for intermediate to advanced amateurs, customized processing Yes, logo printing No, brand Amaishi, origin Yangzhou, Jiangsu, 48-hour dispatch via ZTO, shipping from 0 CNY, 7-day returns. Weight 360 g from Packaging information; attribute weight 95-100 g is a template error.",
     "counterfeit_risk": false
   },
   {
@@ -600,5 +600,2077 @@
     },
     "notes_en": "Pictured grey 4013 variant. Other listed colors: blue, green, black red and black-blue; separate prices not shown. Image specifications: 46.5 cm length, 25 cm width, 3.8 cm thickness, 365 +/- 10 g weight, 12 cm handle length, 11 cm handle circumference, 27-29 cm balance point, and 27 x 25 cm racket face. Free racket bag shown. Conflicting listing-level weight specification: 320 g inclusive to below 330 g; weight_kg uses image-specific 365 g nominal figure. Product listed for winter 2025. Preorder dispatch within five days. No sales, product reviews or store rating shown. No supplier verification or store classification shown.",
     "counterfeit_risk": false
+  },
+  {
+    "id": 14,
+    "platform": "1688",
+    "url": "https://detail.1688.com/offer/1061421085910.html",
+    "title_original": "LED护眼台灯学生宿舍床头阅读USB台灯长臂伸缩折叠夹子台灯",
+    "title_en": "LED Eye-Care Desk Lamp for Student Dorms and Bedside Reading, USB Clamp Lamp with Long Folding Swing Arm",
+    "category": "desk_lamp",
+    "image": "images/14.jpg",
+    "material_en": "Metal",
+    "size": "Lamp head 32.5 × 5.5 × 2 cm; two arm sections of 36 cm each (TD01 single head)",
+    "size_cm": [
+      40,
+      12,
+      8
+    ],
+    "weight_kg": 0.71,
+    "weight_includes_packaging": false,
+    "attributes": {
+      "Model": "TD01",
+      "Brand": "多米发 (Duomifa)",
+      "Illuminance": "National AA grade",
+      "Extra function": "Study lamp",
+      "Switch": "Inline cord switch",
+      "Power supply": "USB",
+      "Smart control": "No",
+      "Shade material": "Metal",
+      "Color rendering index": "≥90",
+      "Color temperature": "3000K–6500K",
+      "Dimming": "3 color modes, adjustable brightness",
+      "Power": "12 W",
+      "Rated voltage": "≤36 V",
+      "Lamp head interface": "USB",
+      "Installation": "Clamp mount (clamps desks up to 5.5 cm thick)",
+      "Style": "Modern minimalist",
+      "Plug standards": "US, UK, EU",
+      "Certification": "CE",
+      "Battery life": "Long-lasting (as listed)",
+      "Use": "Office, study",
+      "Cross-border export supply": "Yes",
+      "Main downstream platforms": "eBay, Amazon, Wish, AliExpress, independent sites, Lazada, other",
+      "Main sales regions": "Africa, Europe, South America, Southeast Asia, North America, Northeast Asia, Middle East, other",
+      "Own brand available for licensing": "No",
+      "Patent": "No",
+      "Place of origin": "Mainland China (Dongguan, Guangdong)"
+    },
+    "moq": 1,
+    "price_tiers_cny": [
+      {
+        "min_qty": 1,
+        "price": 20.9
+      }
+    ],
+    "lead_time_days": 2,
+    "customizable": true,
+    "customization_options_en": "OEM logo labeling (LOGO贴牌)",
+    "supplier": {
+      "name_original": "东莞市星航智联电子科技有限公司",
+      "name_en": "Dongguan Xinghang Zhilian Electronic Technology Co., Ltd.",
+      "city": "Dongguan",
+      "badges": [
+        "超级工厂",
+        "四星供应链",
+        "深度认证"
+      ],
+      "store_type": null,
+      "seller_type": "factory",
+      "years_active": 11,
+      "taobao_credit_level": null,
+      "service_scores_5pt": null,
+      "positive_review_pct": 100,
+      "repurchase_rate_pct": 40.1,
+      "sales_count": 5100,
+      "sales_count_type": "orders"
+    },
+    "counterfeit_risk": false,
+    "notes_en": "Price range ¥20.90–¥59.90 depending on variant, MOQ 1 set; ¥20.90 is the 'from' price (default shown variant: black single-head TD01). Estimated first-item price after coupon from ¥15.90 (¥5 red packet); sample fee refunded on order. Dropshipping price from ¥20.90. Variant prices (¥, range depends on clamp/adapter option; estimated first-item price after coupon in brackets): black single-head 20.90–28.70 (15.90); white single-head 20.90–28.70 (15.90); black double-head USB 45.90–48.90 (40.90); white double-head USB 45.90–48.90 (40.90); white double-head 12 V adapter UK plug 57.90–59.90 (52.90); other 12 V adapter double-head variants not captured. Shipping from ¥8; estimated delivery 4 days within China. Variants: black, white, black/white double-head (USB), black/white double-head with 12 V adapter (US, EU or UK plug); each with iron clamp or aluminium clamp, single-head colors also with 12 V adapter option. Single-head TD01: product images list single size 42×15×4.5 cm (box) and unit weight 0.71 kg; carton 43.5×32×49 cm, 15.2 kg, 20 pcs. Size/weight table: 47×16.56×5 cm, 3,891.6 cm³, 710 g for all variants. It is not stated whether 0.71 kg includes packaging. Double-head version: heads 2 × 32.5 cm, single size 47×15.5×5 cm, 0.87 kg, carton 48.5×32.5×51.5 cm, 18.4 kg. Ships from Dongguan, Guangdong; 48-hour shipping commitment; shipping from ¥8; return shipping covered, 7-day no-reason returns, compensation for late shipping; quality continuously monitored (安心品质). Accepts Google Pay, Visa, Apple Pay, World First, Mastercard. Sales: 5,100+ across all platforms (sales_count), 20+ positive reviewers, 100+ buyers added to cart, 60+ favorites. Reviews: rating 5.0, product positive rate 100% (positive_review_pct is product-level; store-level rate not visible), 316 reviews (181 with photos); tags: very cheap, solid workmanship, soft light. Reviews: finally found the style I wanted at a great price; a buyer ordered 12 white iron-clamp lamps at once. Supplier: Dongguan Xinghang Zhilian Electronic Technology Co., Ltd. (store banner truncated after 有限…; manufacturer name 星航智联 in parameters), Super Factory, 11 years on 1688, main business lighting; quality compliance 100%, fulfilment rate 81%; in-depth certification by CTI (no. SZA47067-01); AI 4-star supply chain; factory 5,300 m², founded June 2016, 122 employees; listed in the 2026 Gold Manufacturing ranking (one-diamond factory); located in Gaobu Town, Dongguan; 26 products; store repurchase rate 40.1%; 7×24h customer service."
+  },
+  {
+    "id": 15,
+    "platform": "1688",
+    "url": "https://detail.1688.com/offer/624406159076.html",
+    "title_original": "护眼台灯触摸调光调色护眼书桌学生宿舍充电学习儿童卧室床头灯",
+    "title_en": "Eye-Care LED Desk Lamp with Touch Dimming and Color Temperature Control, Rechargeable Study Lamp for Student Dorms, Kids' Rooms and Bedside",
+    "category": "desk_lamp",
+    "image": "images/15.jpg",
+    "material_en": "Plastic",
+    "size": "10 × 5.9 × 29.5 cm (small, plug-in version)",
+    "size_cm": [
+      32,
+      12,
+      8
+    ],
+    "weight_kg": 0.35,
+    "weight_includes_packaging": true,
+    "attributes": {
+      "Model": "868",
+      "Brand": "夏居乐 (Xiajule)",
+      "Illuminance": "National A grade",
+      "Extra functions": "Decoration, tap light, night light, study lamp, ambient light; phone stand",
+      "Switch": "Touch",
+      "Power supply": "Mains (plug-in); rechargeable versions available",
+      "Smart control": "Yes (touch)",
+      "Shade material": "Plastic",
+      "Color rendering index": "80–89",
+      "Color temperature": "3 color temperatures",
+      "Dimming": "3-level brightness (white-light versions) or dimming + color change; stepless dimming per seller images",
+      "Power": "6–10 W",
+      "Rated voltage": "≤36 V",
+      "Lamp head interface": "Type-C",
+      "Battery life": "About 2 hours (rechargeable versions)",
+      "Installation": "Foldable desktop lamp",
+      "Style": "Modern minimalist",
+      "Flicker-free": "Yes (seller claim)",
+      "Standard": "GB7000.204-2023",
+      "Certifications": "EU CE; brand qualifications CE, FCC, ROHS",
+      "Plug": "Chinese standard",
+      "Use": "Dorm, study; rechargeable and plug-in",
+      "Cross-border export supply": "Yes",
+      "Main downstream platforms": "eBay, Amazon, Wish, AliExpress, independent sites, Lazada",
+      "Main sales regions": "Africa, Europe, South America, Southeast Asia, North America, Northeast Asia, Middle East",
+      "Own brand available for licensing": "Yes",
+      "Patent": "No",
+      "Place of origin": "Mainland China",
+      "Includes": "USB data cable"
+    },
+    "moq": 1,
+    "price_tiers_cny": [
+      {
+        "min_qty": 1,
+        "price": 9.6
+      }
+    ],
+    "lead_time_days": null,
+    "customizable": true,
+    "customization_options_en": "Add logo (screen printing / laser engraving +¥0.2 per piece from 100 pcs), custom color gift box (+¥1 from 1,000 pcs), plug-type customization (EU charger +¥2 from 100 pcs)",
+    "supplier": {
+      "name_original": "深圳恒视亮电器有限公司",
+      "name_en": "Shenzhen Hengshiliang Electrical Appliance Co., Ltd.",
+      "city": "Shantou",
+      "badges": [
+        "源头旗舰",
+        "实力商家",
+        "深度认证"
+      ],
+      "store_type": null,
+      "seller_type": "factory",
+      "years_active": 7,
+      "taobao_credit_level": null,
+      "service_scores_5pt": null,
+      "positive_review_pct": 91,
+      "repurchase_rate_pct": 41.2,
+      "sales_count": 65000,
+      "sales_count_type": "orders"
+    },
+    "counterfeit_risk": false,
+    "notes_en": "Default variant: small, plug-in, 3-level white light with adjustable brightness: ¥9.60, MOQ 1 piece. Price range ¥9.60–¥19.60; estimated first-item price after coupons from ¥1.60 (limited-time 10% off with free shipping, first order ¥3 off, ¥5 red packet; part of the 'Ten-billion subsidy' 百亿补贴 promotion). Dropshipping: ¥11.70 per piece with free shipping, ¥9.70 from 2 pieces. Variant prices (¥, stock about 820,000–887,000 each): small plug-in white light 9.60; small plug-in dimming + color 10.30; small rechargeable white light 11.19; small rechargeable XH4800 dimming + color 12.08; large plug-in dimming + color + cable 14.36; large plug-in + cable + charger head 16.34; large rechargeable XH4000 + cable 16.63; large rechargeable XH4000 + cable + charger 18.61; large rechargeable XH4800 + cable 17.62; large rechargeable XH4800 + cable + charger 19.60. Sizes/weights (L×W×H cm, g): small versions 10×5.9×29.5 (1,740.5 cm³), 161 g plug-in white, 200 g plug-in color, 188 g rechargeable white, 220 g rechargeable XH4800; large versions 12.5×6×33.5 (2,512.5 cm³), 300 g (336 g XH4000 + charger, 349 g XH4800 + charger). Parameter table lists 0.25 kg. Product image of the plug-in model shows head 25 cm, height 28 cm, base 13.5×9 cm. Ships from Shantou, Guangdong (pay before 18:00, delivered the day after tomorrow within China); free shipping; return shipping covered; 7-day no-reason returns; Select (严选) compensation for quality issues; 100% genuine, 4× compensation for counterfeits. Accepts Google Pay, Visa, Apple Pay, World First, Mastercard. 65,000+ sold; 2,400+ positive reviewers; product repurchase rate 36.71%; 2,900+ buyers added to cart; 10,000+ favorites; 700+ recent buyers. Reviews: rating 4.7, product positive rate 91% (positive_review_pct is product-level), on-time shipping 87%, refunds 0%; 2,656 reviews (2,419 positive, 88 neutral); tags: patient customer service (29), very cheap (20), good quality (20), great value (13), worth buying (9), fast shipping. Supplier: Shenzhen Hengshiliang Electrical Appliance Co., Ltd., Source Flagship (源头旗舰) and Strength Merchant (实力商家), 7 years on 1688; quality compliance 99.8%, overall fulfilment 99.9%, store repurchase rate 41.2%; in-depth certified by INTERTEK; 2,600+ repeat customers, 700+ cross-border buyers, founded 2020; #2 in the screen eye-care lamp hot-selling list (source flagship ranking). Company name says Shenzhen but goods ship from Shantou; city set to the shipping city. lead_time_days not stated (delivery estimate only)."
+  },
+  {
+    "id": 16,
+    "platform": "1688",
+    "url": "https://detail.1688.com/offer/746024955996.html",
+    "title_original": "led台灯学生宿舍护眼学习灯磁吸酷毙灯可旋转卧室床头书桌专用",
+    "title_en": "Magnetic LED Light Bar for Student Dorms, Rotating Eye-Care Study Lamp for Bedside and Desk",
+    "category": "desk_lamp",
+    "image": "images/16.jpg",
+    "material_en": "Plastic",
+    "size": "32 × 2 × 4 cm (light bar)",
+    "size_cm": [
+      34,
+      6,
+      5
+    ],
+    "weight_kg": 0.12,
+    "weight_includes_packaging": true,
+    "attributes": {
+      "Model": "DL108000",
+      "Product name": "Portable dorm 'cool light' (酷毙灯) magnetic light bar",
+      "Mounting": "Magnetic, detachable from adhesive base; rotates 80°",
+      "Power supply": "USB (plug-in version); rechargeable versions available",
+      "Voltage": "≤36 V",
+      "Rated power": "9 W",
+      "Switch": "Touch (long press dims, short press changes color); remote control on remote version",
+      "Dimmable": "Yes, 1%–100% stepless",
+      "Color temperature": "3 modes: white, warm, warm white",
+      "Lens": "Honeycomb anti-glare lens",
+      "Eye care": "National A grade, no blue light (seller claim)",
+      "Smart control": "No",
+      "Style": "Modern minimalist",
+      "Includes": "Base, USB charging cable, double-sided tape (+ remote on remote version)",
+      "Cross-border export supply": "Yes",
+      "Main sales regions": "Europe, Southeast Asia, Middle East",
+      "Main downstream platforms": "eBay, Amazon, Wish, AliExpress, independent sites, Lazada",
+      "Own brand available for licensing": "Yes"
+    },
+    "moq": 1,
+    "price_tiers_cny": [
+      {
+        "min_qty": 1,
+        "price": 7.5
+      }
+    ],
+    "lead_time_days": null,
+    "customizable": true,
+    "customization_options_en": "OEM logo labeling (LOGO贴牌)",
+    "supplier": {
+      "name_original": "深圳市福田区新奋乐电子厂",
+      "name_en": "Shenzhen Futian District Xinfenle Electronics Factory",
+      "city": "Shenzhen",
+      "badges": [
+        "三星供应链"
+      ],
+      "store_type": null,
+      "seller_type": "factory",
+      "years_active": 5,
+      "taobao_credit_level": null,
+      "service_scores_5pt": null,
+      "positive_review_pct": 97,
+      "repurchase_rate_pct": 45,
+      "sales_count": 100000,
+      "sales_count_type": "orders"
+    },
+    "counterfeit_risk": false,
+    "notes_en": "Default variant: 32 cm plug-in version (plug-in only, dimming + color change): ¥7.50, MOQ 1 piece. Price range ¥7.50–¥10.80; estimated first-item price after ¥5 red packet from ¥2.50. Dropshipping: ¥10 per piece with free shipping, ¥7.50 from 2 pieces. Variant prices (¥): 32 cm plug-in 7.50 (stock 56,978); 32 cm touch, rechargeable + plug-in 8.70 (stock 9.76M); 32 cm remote-control, rechargeable + plug-in, 10/30-minute sleep timer 10.80 (stock 925,830). Size 320×20×40 mm (hand-measured, 1–2 cm tolerance). Weight not shown. Ships from Shantou, Guangdong (pay before 16:00, delivered the day after tomorrow within China); shipping from ¥2; return shipping covered, 7-day no-reason returns, compensation for late shipping. Accepts Google Pay, Visa, Apple Pay, World First, Mastercard. 100,000+ sold; 100+ positive reviewers; 400+ buyers added to cart; 600+ favorites. Reviews: rating 4.9, product positive rate 97% (positive_review_pct is product-level), 3,567 reviews (3,564 positive, 2 neutral, 2,593 with photos); tags: good quality, friendly customer service, fast shipping, very affordable, convenient magnetic design, great value. Reviews: natural color temperature, 1–3 hours per charge, bright enough for a dorm bed tent, recommends the remote version; great for students on a bed frame. Supplier: Shenzhen Futian District Xinfenle Electronics Factory, 5 years on 1688, AI 3-star supply chain; quality compliance 99.7%, overall fulfilment 99.3%, store repurchase rate 45% (44.9% on product page); also sells flashlights and other LED lamps under the Fenle (奋乐) name. Company is in Shenzhen; goods ship from Shantou."
+  },
+  {
+    "id": 17,
+    "platform": "1688",
+    "url": "https://detail.1688.com/offer/1006742433504.html",
+    "title_original": "台灯学习 LED可充插电式学生写作业宿舍卧室床头阅读灯现代简约",
+    "title_en": "LED Study Desk Lamp, Rechargeable or Plug-In, for Student Homework, Dorms and Bedside Reading, Modern Minimalist",
+    "category": "desk_lamp",
+    "image": "images/17.jpg",
+    "material_en": "Plastic",
+    "size": null,
+    "size_cm": [
+      25,
+      12,
+      8
+    ],
+    "weight_kg": 0.2,
+    "weight_includes_packaging": false,
+    "attributes": {
+      "Model": "DL28000 basic version, square-head flexible gooseneck lamp (方头软管台灯)",
+      "Brand": "星展 (Xingzhan)",
+      "Illuminance": "Basic lighting",
+      "Switch": "Touch (parameters); plug-in version image says mechanical switch",
+      "Power supply": "USB",
+      "Smart control": "No",
+      "Shade material": "Plastic",
+      "Color rendering index": "80–89",
+      "Color temperature": "3 colors: white, warm, natural light",
+      "Dimming": "Stepless brightness (seller image)",
+      "Power": "5–12 W",
+      "Voltage": "≤36 V",
+      "Gooseneck": "Bends freely",
+      "Battery": "Built-in large-capacity lithium battery (rechargeable version)",
+      "Eye care claims": "Reduced blue light (RG0), double anti-glare, no visible flicker, no radiation",
+      "Certification": "None",
+      "Includes": "Type-C charging cable",
+      "Style": "Modern minimalist",
+      "Cross-border export supply": "Yes",
+      "Main downstream platforms": "eBay, Amazon, Wish, AliExpress, independent sites, Lazada",
+      "Main sales regions": "Africa, Europe, South America, Southeast Asia, North America, Northeast Asia, Middle East",
+      "Own brand available for licensing": "Yes",
+      "Patent": "No",
+      "Place of origin": "Mainland China"
+    },
+    "moq": 1,
+    "price_tiers_cny": [
+      {
+        "min_qty": 1,
+        "price": 6.5
+      }
+    ],
+    "lead_time_days": null,
+    "customizable": true,
+    "customization_options_en": "OEM logo labeling (LOGO贴牌)",
+    "supplier": {
+      "name_original": "佛山市富光盛科技有限公司",
+      "name_en": "Foshan Fuguangsheng Technology Co., Ltd.",
+      "city": "Foshan",
+      "badges": null,
+      "store_type": null,
+      "seller_type": null,
+      "years_active": 1,
+      "taobao_credit_level": null,
+      "service_scores_5pt": [
+        4.0
+      ],
+      "positive_review_pct": 75,
+      "repurchase_rate_pct": 30,
+      "sales_count": 100,
+      "sales_count_type": "orders"
+    },
+    "counterfeit_risk": false,
+    "notes_en": "Default variant (selected in the selector): square-head gooseneck lamp, plug-in version, ¥6.50, MOQ 1 piece. Price range ¥6.50–¥9.50; estimated first-item price after coupons from ¥0.50 (first order ¥1 off, ¥5 red packet). Dropshipping price from ¥6.50. Variant prices (¥): rechargeable 7.50 (stock 3,333); plug-in 6.50 (stock 3,370); remote-control 9.50 (stock 3,140). All variants weigh 200 g. Dimensions not shown. Ships from Shantou, Guangdong (pay before 16:00, delivered tomorrow within China); shipping from ¥2; return shipping covered, 7-day no-reason returns, compensation for late shipping. Accepts Google Pay, Visa, Apple Pay, World First, Mastercard. 100+ sold; product repurchase rate 20%; only 2 reviews (rating 5.0, product positive rate 100%, no text shown). positive_review_pct is the store positive rate (75%). Supplier: Foshan Fuguangsheng Technology Co., Ltd., 1 year on 1688; store repurchase rate 30% (29.7% on product page), store service score 4, overall fulfilment 89%, store positive review rate 75%. Seller type not stated; company is in Foshan, goods ship from Shantou. New, low-volume listing compared with ids 15 and 16."
+  },
+  {
+    "id": 18,
+    "platform": "Taobao",
+    "url": "https://item.taobao.com/item.htm?id=1017583495255",
+    "title_original": "可定时折叠台灯学习儿童小学生宿舍大学生多功能LED灯卧室床头灯",
+    "title_en": "Foldable LED Desk Lamp with Timer, Multifunctional Study Lamp for Kids, Primary School and College Dorms, Bedroom Bedside Lamp",
+    "category": "desk_lamp",
+    "image": "images/18.jpg",
+    "material_en": "Plastic",
+    "size": null,
+    "size_cm": [
+      25,
+      14,
+      8
+    ],
+    "weight_kg": 0.45,
+    "weight_includes_packaging": true,
+    "attributes": {
+      "Brand": "以目 (Yimu)",
+      "Model": "L83",
+      "Light source": "LED",
+      "Blue light hazard class": "RG0",
+      "Power supply": "Rechargeable (USB plug-in versions also available)",
+      "Voltage": "5 V",
+      "Color rendering index": "Ra > 80",
+      "Illuminance uniformity": "3–6",
+      "Dimming": "Touch dimming, 5–100% brightness; long press for stepless dimming",
+      "Color temperature": "3000K–6000K (white, warm, natural light)",
+      "Switch": "Touch (fingerprint touch control)",
+      "Timer": "30-minute auto-off (three-key and clock versions)",
+      "Battery options": "1,600, 2,800 or 3,600 mAh",
+      "Design": "Foldable, phone stand in the base, honeycomb anti-glare lens",
+      "Suitable desk size": "1 m²",
+      "Body material": "Plastic",
+      "Includes": "Type-C charging cable"
+    },
+    "moq": null,
+    "price_tiers_cny": [
+      {
+        "min_qty": 1,
+        "price": 16.9
+      }
+    ],
+    "lead_time_days": 1,
+    "customizable": false,
+    "customization_options_en": null,
+    "supplier": {
+      "name_original": "以目旗舰店",
+      "name_en": "Yimu Flagship Store",
+      "city": "Shantou",
+      "badges": [
+        "天猫"
+      ],
+      "store_type": "tmall_flagship",
+      "seller_type": "brand_official",
+      "years_active": null,
+      "taobao_credit_level": null,
+      "service_scores_5pt": [
+        4.6,
+        4.9,
+        4.6
+      ],
+      "positive_review_pct": 98,
+      "repurchase_rate_pct": null,
+      "sales_count": 8000,
+      "sales_count_type": "orders"
+    },
+    "counterfeit_risk": false,
+    "notes_en": "Default variant (selected): three-key version, 2,800 mAh rechargeable + plug-in, 30-min timer, 3 colors, free charging cable: list price ¥16.90, final price ¥15.30 (¥1.60 off). Cheapest variant from ¥8.20 after platform subsidy ('天降礼金' ¥2.70 off; ¥10.90 before discount). 10 variants, prices shown in selector (¥, after discounts): plug-in only, 3-level dimming + color 8.2 (100+ buyers); single-key touch 1,600 mAh 12.5, 2,800 mAh 13.5, 3,600 mAh 12.1; three-key 1,600 mAh 14.3, 2,800 mAh 15.3, 3,600 mAh 16.1; three-key clock version 1,600 mAh 17.9, 2,800 mAh 18.9, 3,600 mAh 19.7. Ships from Shantou, Guangdong; estimated to ship within 5 hours, delivered the day after tomorrow (within China); free express shipping; 4× compensation for counterfeits; 7-day no-reason returns/exchanges; optional Tmall replacement service (1 year ¥4.4). Size and weight not shown. 8,000+ sold across all platforms; 367 favorites; 3,000 repeat customers in a year; 1,000+ buyers in last 7 days; listed in the writing desk lamp good-value ranking. 200+ reviews (200+ positive); tags: great experience (36), very bright (36), just-right brightness (26), good promo price. Reviews: switch works well, matches anything, nice design; 3 brightness levels, base doubles as a phone stand. Q&A: is it bright enough? buyer: it's OK. Store: Tmall flagship 以目旗舰店, rating 4.7, 191 followers; item quality 4.6 (medium, 88VIP positive rate 98%), logistics 4.9 (high, on-time shipping 99%), service 4.6 (medium, customer service replies in 25 s on average); 400 reviewers rated the experience excellent; 300 repeat customers in last 90 days; 9,000+ 88VIP orders in a year; store best seller is a foldable clock desk lamp (10,000+ sold, ¥12.04)."
+  },
+  {
+    "id": 19,
+    "platform": "Taobao",
+    "url": "https://item.taobao.com/item.htm?id=711431372352",
+    "title_original": "typec夹式小台灯学习专用学生宿舍led护眼阅读书桌充电卧室床头灯",
+    "title_en": "Type-C Clip-On Small LED Desk Lamp for Studying, Student Dorm Eye-Care Reading Lamp, Rechargeable Bedside Light",
+    "category": "desk_lamp",
+    "image": "images/19.jpg",
+    "material_en": "ABS plastic (parameters list PVC)",
+    "size": "12 × 45.5 cm (clip width × height); light panel 10 cm diameter",
+    "size_cm": [
+      20,
+      12,
+      8
+    ],
+    "weight_kg": 0.25,
+    "weight_includes_packaging": true,
+    "attributes": {
+      "Brand": "洁丰祥 (Jiefengxiang)",
+      "Model": "3301 (XK-3301)",
+      "Mounting": "Clip-on, can also stand; flexible gooseneck",
+      "Light source": "LED",
+      "Rated power": "5 W",
+      "Color temperature": "4000K (stepless color adjustment per seller images)",
+      "Color rendering index": "Ra > 90 (parameters); Ra 84.4, R9 15 (product info image)",
+      "Blue light hazard class": "RG0",
+      "Illuminance uniformity": "≤ 3",
+      "Dimming": "Stepless, with brightness memory",
+      "Switch": "Touch (smart switch control)",
+      "Power supply": "Rechargeable via Type-C; plug-in-only versions available",
+      "Battery options": "3,700 to 6,200 mAh (product info image lists 6,000 mAh)",
+      "Voltage": "≤36 V",
+      "Shading": "Pass",
+      "Warranty": "10 years (as listed)",
+      "Colors": "White, mint blue, fresh green, peach pink",
+      "Shapes": "Round, ring and long panel heads",
+      "Includes": "1.5 m Type-C cable (some variants also a charger plug)"
+    },
+    "moq": null,
+    "price_tiers_cny": [
+      {
+        "min_qty": 1,
+        "price": 25.8
+      }
+    ],
+    "lead_time_days": 1,
+    "customizable": false,
+    "customization_options_en": null,
+    "supplier": {
+      "name_original": "洁丰祥旗舰店",
+      "name_en": "Jiefengxiang Flagship Store",
+      "city": "Ningbo",
+      "badges": [
+        "天猫"
+      ],
+      "store_type": "tmall_flagship",
+      "seller_type": "brand_official",
+      "years_active": null,
+      "taobao_credit_level": null,
+      "service_scores_5pt": [
+        4.4,
+        4.9,
+        4.8
+      ],
+      "positive_review_pct": 96,
+      "repurchase_rate_pct": null,
+      "sales_count": 20000,
+      "sales_count_type": "orders"
+    },
+    "counterfeit_risk": false,
+    "notes_en": "Default variant (selected): round head, rechargeable + plug-in, 5,000 mAh, with charger plug and 1.5 m cable, brightness memory, stepless dimming: list price ¥25.80, final price ¥18.07 (¥7.73 off). Flash-sale price from ¥13.75 (¥23.80 before discount; platform subsidy ¥1). About 35 variants; prices shown in selector (¥, after discounts): round: plug-in only 10.07; 3,700 mAh 13.22; 4,500 mAh 14.02, with plug 16.45; 5,000 mAh 15.65 (1,000+ added to cart), with plug 18.07; 6,200 mAh mint blue/fresh green/peach pink 16.45; 6,200 mAh white 13.75 (store pick), with plug 21.50. Ring: plug-in 15.02; 4,500 mAh 16.45, with plug 23.12; 5,000 mAh 20.42, with plug 24.92; 6,200 mAh 21.32, mint blue 20.69, peach pink 21.32, fresh green 18.89, with plug 21.22. Long panel: plug-in 22.22 or 9.97; 4,500 mAh colors 26.72, white 24.02, with plug 25.82; 5,000 mAh 28.52, with plug 28.52; 6,200 mAh 25.27, with plug 28.66. Size from product info image: 120×450 mm, height 455 mm, light panel 100 mm. Weight not shown. Ships from Ningbo, Zhejiang; delivered tomorrow before 18:00 (within China); free express shipping, SF Express optional; 15-day price protection; free return for damage; 4× compensation for counterfeits; 7-day no-reason returns; store promises 365-day replacement, long warranty, official invoices. 20,000+ sold; 10,000+ favorites; 534 repeat customers for this item; 2,000 store repeat customers in a year; #3 in clip-on desk lamp positive-review ranking. 4,000+ reviews (4,000+ positive), 1,000+ with photo/video; tags: overall good (419), very bright (409), great experience (351), cheap (200+). AI review summary: bright enough with multiple levels, soft light; practical for study, reading, office and night use; clip design flexible, can stand or clip; charges quickly, compact, sensitive touch switch. Reviews: good quality, 3 color modes, worth buying; fast shipping, well packed, matches the description. Q&A: bright enough for reading? yes, adjustable; battery life: a buyer used it over an hour and still had charge. Store: Tmall flagship 洁丰祥旗舰店, rating 4.7, 8,472 followers; item quality 4.4 (medium, 88VIP positive rate 96%), logistics 4.9 (high, on-time shipping 97%), service 4.8 (high, customer satisfaction 91%); 800 reviewers rated the experience excellent; store best sellers include a dorm desk lamp (10,000+ sold, ¥7.31). Checkout options: switch type touch only; free return-shipping insurance (large-item insurance ¥0.97); optional home installation ¥66; a free gift included."
+  },
+  {
+    "id": 20,
+    "platform": "Taobao",
+    "url": "https://item.taobao.com/item.htm?id=1099653554132",
+    "title_original": "可充电小台灯护眼学习专用宿舍大学生充电台灯书桌夹子式阅读卧室",
+    "title_en": "Rechargeable Small Clip-On Desk Lamp, Eye-Care Study Lamp for College Dorms, Desk and Bedroom Reading",
+    "category": "desk_lamp",
+    "image": "images/20.jpg",
+    "material_en": "Plastic (ABS per variant image)",
+    "size": null,
+    "size_cm": [
+      20,
+      12,
+      8
+    ],
+    "weight_kg": 0.25,
+    "weight_includes_packaging": true,
+    "attributes": {
+      "Brand": "恒保亮 (Hengbaoliang)",
+      "Model": "L91",
+      "Mounting": "Clip-on, flexible gooseneck, large round light panel",
+      "Light source": "LED",
+      "Dimming": "Stepless",
+      "Color temperature": "3 color temperatures (4000K listed on variant image)",
+      "Blue light hazard class": "RG0",
+      "Power supply": "USB (Type-C); rechargeable, plug-in-only version available",
+      "Battery options": "1,200, 2,800, 4,000 or 5,000 mAh",
+      "Control": "Touch",
+      "Voltage": "5 V",
+      "Lens": "Honeycomb lens, high color rendering (seller claim)",
+      "Includes": "USB cable"
+    },
+    "moq": null,
+    "price_tiers_cny": [
+      {
+        "min_qty": 1,
+        "price": 19.3
+      }
+    ],
+    "lead_time_days": 1,
+    "customizable": false,
+    "customization_options_en": null,
+    "supplier": {
+      "name_original": "恒保亮·品牌官方授权",
+      "name_en": "Hengbaoliang – Official Brand Authorization",
+      "city": "Shantou",
+      "badges": [
+        "国货严选",
+        "品牌官方授权"
+      ],
+      "store_type": null,
+      "seller_type": "authorized_store",
+      "years_active": null,
+      "taobao_credit_level": null,
+      "service_scores_5pt": null,
+      "positive_review_pct": null,
+      "repurchase_rate_pct": null,
+      "sales_count": 50000,
+      "sales_count_type": "orders"
+    },
+    "counterfeit_risk": false,
+    "notes_en": "Default variant (store manager's pick, selected): 'Supreme' version, 5,000 mAh, 3 color temperatures, stepless dimming, free USB cable: list price ¥19.30, final flash-sale price ¥13.52 (¥5.78 off: ¥4.82 instant discount + ¥0.96 subsidy). Factory coupon ¥5 off ¥50. Trade-in estimate ¥9. 8 variants (¥, after discounts): plug-in only, 3-level white light 9.76; 'Enjoy' 1,200 mAh 11.49; 'Deluxe' 2,800 mAh 12.12 or 14.22; 'Flagship' 4,000 mAh 12.82 or 15.06; 'Supreme' 5,000 mAh 13.52 or 16.32 (pairs differ in an option not fully visible). Size and weight not shown. Sold through Taobao's 国货严选 (Domestic Goods Select) channel as an officially authorized store of the brand 恒保亮 (100% genuine). No Tmall or enterprise shop label is shown, so store_type is null; Tmall replacement services are offered (1–4 years ¥4.40–¥14.50; Tmall repair 1–3 years ¥4.80–¥11.60). Ships from Shantou, Guangdong; ships today, delivered the day after tomorrow (within China); free express shipping; 4× compensation for counterfeits; free return for damage; 15-day price protection; 180-day replacement instead of repair; return insurance; compensation for late shipping; fast refunds. 50,000+ sold across all platforms; tagged popular new product; #6 in the 国货严选 clip-on desk lamp bestseller list; 600+ visitors in last 7 days; 700,000 store repeat customers in a year (channel figure); 20 favorites. Only 7 reviews for this listing (all 4 stars or above), 10,000+ reviews for the same style; tags include great effect (1,028), just-right brightness (876), great value (729). Reviews: bright enough, 3 colors, soft warm mode works as a night light, good-quality material; wide lighting area, good blue-light control, sensitive switch; good eye-care effect, long battery life."
+  },
+  {
+    "id": 24,
+    "platform": "Yiwugo",
+    "url": "http://www.yiwugo.com/product/detail/967448290.html",
+    "title_original": "德国台灯护眼学习专用国aa级学生儿童书桌写字阅读床头灯防近视",
+    "title_en": "'German-Style' Eye-Care LED Desk Lamp for Studying, National AA Grade, for Students' and Kids' Desks, Writing, Reading and Bedside, Anti-Myopia",
+    "category": "desk_lamp",
+    "image": "images/24.jpg",
+    "material_en": null,
+    "size": null,
+    "size_cm": [
+      35,
+      15,
+      10
+    ],
+    "weight_kg": 0.5,
+    "weight_includes_packaging": false,
+    "attributes": {
+      "Design": "Long wide light bar on a foldable arm, round base with pen holder",
+      "Illuminance": "National AA grade (title claim)",
+      "Versions": "Plug-in eye-care (dimmable color, cable included; optional charger) and smart clock version with XH3600 or XH4000 battery, rechargeable + plug-in, dimmable",
+      "Display": "LED clock (clock versions)"
+    },
+    "moq": 1,
+    "price_tiers_cny": [
+      {
+        "min_qty": 1,
+        "price": 16.64
+      }
+    ],
+    "lead_time_days": 2,
+    "customizable": null,
+    "customization_options_en": null,
+    "supplier": {
+      "name_original": "泓胜百货",
+      "name_en": "Hongsheng General Merchandise",
+      "city": "Shantou",
+      "badges": null,
+      "store_type": "yiwugo_online_only",
+      "seller_type": "trader",
+      "years_active": 3,
+      "taobao_credit_level": null,
+      "service_scores_5pt": null,
+      "positive_review_pct": null,
+      "repurchase_rate_pct": null,
+      "sales_count": 96,
+      "sales_count_type": "orders"
+    },
+    "counterfeit_risk": false,
+    "notes_en": "Default variant (price in the share link): plug-in eye-care version, dimmable color, cable included: ¥16.64. Price range ¥16.64–¥30.80, MOQ 1 piece. Variant prices (¥): plug-in eye-care 16.64; plug-in eye-care + cable + charger 19.00; smart clock XH3600 rechargeable + plug-in, dimmable 28.00 or 30.80; smart clock XH4000 rechargeable + plug-in, dimmable 28.00 or 29.00 (pairs differ in an option cut off in the captures). Product weight 0.5 kg per piece (shipping info; generic value). Size not shown. 'German' (德国) in the title is a marketing word; no German brand is named. Ships from Shantou, Guangdong; express from ¥4 (to Zhejiang: ¥4 first piece, ¥0.60 each extra); ships within 48 hours (average 15 hours), compensation if late; 7-day no-reason returns for retail (not wholesale or custom orders); invoices available; instant refund within 12 hours before shipping. 96 sold, 56 order reviews (visible one: great value, fast shipping). Supplier: 泓胜百货 (Hongsheng General Merchandise), 3 years on Yiwugo, 0 followers, 883 products, 4,199 store reviews; registered address in Zhushan District, Jingdezhen, Jiangxi (a cross-border e-commerce park, no market stall), while goods ship from Shantou; sells unrelated items (Mid-Autumn lanterns, pen holders, children's books), so it is a general-merchandise trader. Seller contact details are shown on the store page but not stored here."
+  },
+  {
+    "id": 25,
+    "platform": "Yiwugo",
+    "url": "http://www.yiwugo.com/product/detail/959391548.html",
+    "title_original": "ed折叠台灯氛围小夜灯usb床头灯卧室灯l学生学习护眼",
+    "title_en": "LED Foldable Desk Lamp, Ambient Night Light, USB Bedside and Bedroom Lamp, Eye-Care Study Lamp for Students",
+    "category": "desk_lamp",
+    "image": "images/25.jpg",
+    "material_en": "PVC",
+    "size": "13 cm base diameter × 42 cm high; round lamp head 11 cm diameter",
+    "size_cm": [
+      45,
+      16,
+      16
+    ],
+    "weight_kg": 0.6,
+    "weight_includes_packaging": true,
+    "attributes": {
+      "Product name": "LED eye-care desk lamp",
+      "Design": "Foldable arm, large round lamp head, phone stand in the base",
+      "Charging": "USB",
+      "Battery": "Built-in lithium battery, XH3600 (seller image)",
+      "Power supply": "Rechargeable + plug-in",
+      "Light source": "Cool/warm dual-color LED",
+      "Brightness": "3 levels (low / medium / high)",
+      "Switch": "Smart touch",
+      "Adjustment": "180°",
+      "Illuminance": "AA (seller claim)",
+      "Includes": "USB data cable",
+      "Export": "Export-only supply (专供出口)"
+    },
+    "moq": 200,
+    "price_tiers_cny": [
+      {
+        "min_qty": 200,
+        "price": 15.0
+      }
+    ],
+    "lead_time_days": null,
+    "customizable": null,
+    "customization_options_en": null,
+    "supplier": {
+      "name_original": "义乌启点LED照明",
+      "name_en": "Yiwu Qidian LED Lighting",
+      "city": "Jinhua",
+      "badges": null,
+      "store_type": "yiwugo_physical_stall",
+      "seller_type": null,
+      "years_active": 6,
+      "taobao_credit_level": null,
+      "service_scores_5pt": null,
+      "positive_review_pct": null,
+      "repurchase_rate_pct": null,
+      "sales_count": null,
+      "sales_count_type": null
+    },
+    "counterfeit_risk": false,
+    "notes_en": "Wholesale listing: ¥15.00 per set, MOQ 200 sets, marked 'export only' (专供出口); no online checkout — buyers must contact the seller ('购买请联系商家'). No variants shown. Size from product information image: height 42 cm, base 13 cm wide (round, so size_cm uses 13 × 13 × 42), lamp head 11 cm diameter; measured by hand, ±1 cm. Weight not shown. Ships from Jinhua, Zhejiang. Sales count not shown. Supplier: 义乌启点LED照明 (Yiwu Qidian LED Lighting, watermark 'QiDianLEDLight'), 6 years on Yiwugo, physical stall at Yiwu International Trade City District 2, Gate 28, 2nd floor, Street 7, No. 13908; 392 products, 33 reviews, 0 followers; stall photos show solar lights, floodlights, fans and work gloves; other listings are disco bulbs and solar lights with MOQs of 500–1,000. Seller type not stated. Contact details on the store page are not stored here."
+  },
+  {
+    "id": 26,
+    "platform": "Yiwugo",
+    "url": "http://www.yiwugo.com/product/detail/936082330.html",
+    "title_original": "LED台灯LED马卡龙台灯LED北欧风格台灯",
+    "title_en": "LED Desk Lamp, Macaron-Color Nordic Style Eye-Care Desk Lamp",
+    "category": "desk_lamp",
+    "image": "images/26.jpg",
+    "material_en": null,
+    "size": null,
+    "size_cm": [
+      40,
+      20,
+      18
+    ],
+    "weight_kg": 0.9,
+    "weight_includes_packaging": true,
+    "attributes": {
+      "Style": "Nordic, macaron colors",
+      "Colors": "4 colors (teal shown; others not listed)",
+      "Design": "Bent arm with metal-look gold joint, dome shade, pen holder in the round base",
+      "Use": "Eye-care desk lamp"
+    },
+    "moq": 1,
+    "price_tiers_cny": [
+      {
+        "min_qty": 1,
+        "price": 68.0
+      },
+      {
+        "min_qty": 200,
+        "price": 65.0
+      },
+      {
+        "min_qty": 500,
+        "price": 60.0
+      }
+    ],
+    "lead_time_days": 2,
+    "customizable": null,
+    "customization_options_en": null,
+    "supplier": {
+      "name_original": "江门市科朗照明电器有限公司",
+      "name_en": "Jiangmen Kelang Lighting Electrical Appliance Co., Ltd.",
+      "city": "Jinhua",
+      "badges": null,
+      "store_type": "yiwugo_physical_stall",
+      "seller_type": null,
+      "years_active": 13,
+      "taobao_credit_level": null,
+      "service_scores_5pt": null,
+      "positive_review_pct": null,
+      "repurchase_rate_pct": null,
+      "sales_count": null,
+      "sales_count_type": null
+    },
+    "counterfeit_risk": false,
+    "notes_en": "Volume pricing: ¥68 for 1–199 pieces, ¥65 for 200–499, ¥60 from 500 (MOQ 1). No variants selectable in the order panel; images say 4 macaron colors available. Shipping cost to be negotiated (运费待议). Size, material, weight and power specs not shown. Ships from Jinhua, Zhejiang; ships within 48 hours, compensation if late; 7-day no-reason returns for retail (not wholesale or custom orders); invoices available; instant refund within 12 hours before shipping. Sales count not shown. Images watermarked 'wcolang.yiwugo.co'. Supplier: 江门市科朗照明电器有限公司 (Jiangmen Kelang Lighting Electrical Appliance Co., Ltd.; company from Jiangmen, Guangdong), 13 years on Yiwugo with a gold icon, 59 followers, 480 products, 25 reviews; stall at Yiwu International Production Materials Market, 3rd floor, No. 30436 (store_type yiwugo_physical_stall); store photo shows a lighting showroom with a Midea (美的) brand wall; other listings: decorative table lamps (¥60–¥80) and LED plant grow lights. Seller type not stated (lighting company, not confirmed as manufacturer). Contact details not stored."
+  },
+  {
+    "id": 27,
+    "platform": "1688",
+    "url": "https://detail.1688.com/offer/1033784773745.html",
+    "title_original": "鞋架入户门多层家用小窄门口鞋柜出租房用宿舍小型收纳架2026新款",
+    "title_en": "Multi-Tier Entryway Shoe Rack, Narrow Household Doorway Shoe Cabinet for Rentals and Dorms, Small Storage Rack, 2026 New Model",
+    "category": "shoe_rack",
+    "image": "images/27.jpg",
+    "material_en": "Plastic",
+    "size": null,
+    "size_cm": [
+      60,
+      30,
+      10
+    ],
+    "weight_kg": 1.8,
+    "weight_includes_packaging": true,
+    "attributes": {
+      "Function": "With storage shelf",
+      "Brand": "Other (unbranded)",
+      "Item number": "1-132",
+      "Specification": "9 tiers",
+      "Color": "Black",
+      "Processing": "Custom made from sample",
+      "Cross-border export supply": "Yes",
+      "Main downstream platforms": "eBay, Amazon, Wish, AliExpress, independent sites, Lazada",
+      "Certification": "CE (HS260512213)",
+      "Version": "Upgraded thickened",
+      "Style": "Modern minimalist",
+      "Room": "Entryway",
+      "Installation": "Floor-standing, quick assembly",
+      "Suitable shoe types": "Sneakers, boots, high heels",
+      "Main sales regions": "Africa, Europe, South America, Southeast Asia, North America, Northeast Asia, Middle East",
+      "Own brand available for licensing": "Yes",
+      "Home delivery": "No",
+      "Customizable": "Yes"
+    },
+    "moq": 1,
+    "price_tiers_cny": [
+      {
+        "min_qty": 1,
+        "price": 7.8
+      }
+    ],
+    "lead_time_days": 2,
+    "customizable": true,
+    "customization_options_en": "Free (supplier-provided): labels and shipping marks from 1 pc, barcode from 1 pc, neutral packaging from 100 pcs, digital printing from 200 pcs; color gift box +¥2.5/pc from 500 pcs; private label: free labeling, customer-supplied label or no supplier label; custom sizes (price on request); custom from sample",
+    "supplier": {
+      "name_original": "河北美潮美家供应链管理有限公司",
+      "name_en": "Hebei Meichao Meijia Supply Chain Management Co., Ltd.",
+      "city": "Cangzhou",
+      "badges": [
+        "超级工厂",
+        "四星供应链"
+      ],
+      "store_type": null,
+      "seller_type": "factory",
+      "years_active": 3,
+      "taobao_credit_level": null,
+      "service_scores_5pt": null,
+      "positive_review_pct": 99.8,
+      "repurchase_rate_pct": 35.6,
+      "sales_count": 6000,
+      "sales_count_type": "orders"
+    },
+    "counterfeit_risk": false,
+    "notes_en": "Price range ¥7.80–¥25.60 depending on variant, MOQ 1 piece; ¥7.80 is the 'from' price. With first-order coupon (¥5 red packet) final price from ¥2.80. Free sample fee refund on order available. Dropshipping price for 1 unit: ¥15.60. Default variant: 2-tier black (¥7.80). Variant prices (black, ¥): 2-tier 7.80, 3-tier 9.90, 4-tier 12.20, 5-tier 13.90, 6-tier 15.60, 7-tier 18.20, 8-tier 19.60, 9-tier 21.20. White versions also available, up to ¥25.60 for 9-tier white. Stock varies by variant (6-tier black 89,769 pcs). Assembled sizes (W×D×H, from product images): 3-tier 24.5×26.5×34 cm; 4-tier 24.5×26.5×49 cm; 5-tier 24.5×26.5×65 cm; 6-tier 24.5×26.5×80.5 cm; assembled size of the default 2-tier not shown; weight_kg is the 2-tier packed weight. Packaging sizes/weights per variant (L×W×H cm, weight): 2-tier 40×26×5, 320 g; 3-tier 40×26×6.5, 480 g; 4-tier 40×26×8, 640 g; 5-tier 27×25.5×14, 930 g. Ships from Cangzhou, Hebei; expected to ship next day, 48-hour shipping commitment; shipping from ¥0; 7-day no-reason returns. Product rating 5.0 (4,700+ reviews), 1,500+ buyers added to cart. Supplier metrics: quality compliance 99.6%, fulfilment rate 99.7%, store repurchase rate 35.6%. 3 years on 1688; company founded 2011, HQ in Huanghua (Hebei), 20,000 m² factory, annual capacity 20M+ units. A buyer review says it runs small: EU size 43 shoes do not fit. Product badge: 镇店之宝 (store's star product). Dropshipping stats: 300+ dropship orders in last 30 days, 48h pickup rate 100%, 24h pickup rate 73%, dropship quality compliance 99%. App shows 6,000+ sold and 4,700+ positive reviews; estimated delivery 3 days after payment (in China). Accepts Google Pay, Visa, Apple Pay, World First, Mastercard. 300+ buyers purchased recently. Free pickup at city logistics point offered."
+  },
+  {
+    "id": 28,
+    "platform": "1688",
+    "url": "https://detail.1688.com/offer/794684276687.html",
+    "title_original": "鞋架宿舍子门口鞋架结实家用简易防尘小型多功能收纳组装鞋柜",
+    "title_en": "Sturdy Shoe Rack for Dorms and Doorways, Simple Dustproof Small Multifunctional Assembled Storage Shoe Cabinet",
+    "category": "shoe_rack",
+    "image": "images/28.jpg",
+    "material_en": "Plastic",
+    "size": "44 × 31 × 65 cm (model A: 1 column, 4 tiers)",
+    "size_cm": [
+      50,
+      32,
+      8
+    ],
+    "weight_kg": 1.5,
+    "weight_includes_packaging": true,
+    "attributes": {
+      "Function": "Dustproof",
+      "Brand": "Other (unbranded)",
+      "Design": "Modular cube cabinet with translucent flip-up doors",
+      "Style": "Simple modern",
+      "Installation service": "No",
+      "Home delivery": "No",
+      "Cross-border export supply": "Yes",
+      "Main downstream platforms": "Other",
+      "Main sales regions": "Other",
+      "Own brand available for licensing": "No",
+      "Item description": "Multi-layer transparent plastic shoe box"
+    },
+    "moq": 1,
+    "price_tiers_cny": [
+      {
+        "min_qty": 1,
+        "price": 20.0
+      }
+    ],
+    "lead_time_days": 1,
+    "customizable": null,
+    "customization_options_en": null,
+    "supplier": {
+      "name_original": "义乌市意选日用品厂",
+      "name_en": "Yiwu Yixuan Daily Necessities Factory",
+      "city": "Yiwu",
+      "badges": [],
+      "store_type": null,
+      "seller_type": "factory",
+      "years_active": 3,
+      "taobao_credit_level": null,
+      "service_scores_5pt": [
+        4.0
+      ],
+      "positive_review_pct": 93.3,
+      "repurchase_rate_pct": 27,
+      "sales_count": 400,
+      "sales_count_type": "orders"
+    },
+    "counterfeit_risk": false,
+    "notes_en": "Price range ¥20–¥137 depending on variant, MOQ 1 piece; ¥20.00 is the 'from' price (shown for model Z, 1 column 2 tiers). With first-order discount and ¥5 red packet, final price from ¥14. Dropshipping price from ¥20. Variants (columns × tiers, color, L×W×H cm): A 1×4 main-image model; Z 1×2 white 44×31×31; V 2×2 milky white 85×31×31 (holds 8 pairs); J 1×4 black floral, D 1×4 new pink: 44×31×65; R 2×4 black floral, O 2×4 new pink: 85×31×65; L 1×6 white, M 1×6 pink 'girls': 44×31×96; X 1×6 black floral 44×32×94; I 2×6 84×32×94; E 1×8 white 44×31×127; B 2×8 black floral 85×31×127; N 1×10 black floral 44×31×158; also C 1×10 milky white, P 2×6 black floral, F 2×8 new pink, K 1×8 black floral, H 2×8 (recommended), Q 3×6 black floral, S 3×6 classic, G 3×8 (popular) — 22 variants in total; per-variant prices not shown in list (model Z: ¥20.00, stock 2,903). size_cm for model A taken from the other 1-column 4-tier variants (all 44×31×65 cm). Weight 300 g is listed without a variant (web page lists it under packaging info). Product description calls it a resin shoe cabinet; upgraded handles and door latches. Ships from Jinhua, Zhejiang; pickup by 05:00 next day; free shipping; estimated delivery about 3 days (within China); 7-day no-reason returns; compensation for quality issues and late shipping (严选: source direct supply, factory price). Accepts Google Pay, Visa, Apple Pay, World First, Mastercard. Product badges: 严选 (Select), 镇店之宝 (store's star product), AI Select index 4.4, listed in a dustproof shoe rack ranking. Store promises: refund for quality issues within 30 days, 60-day price stability for returning customers, stable stock, invoices available. Product rating 4.9 (100+ reviews), 600+ buyers added to cart. Store metrics: repurchase rate 27% (26.9% on product page), service score 4.0, fulfilment rate 94%, store positive review rate 84.3%. Main business: summer cooling products. Dropshipping stats: popularity 444, under 100 dropship orders in last 30 days, 48h pickup rate 96%, 24h pickup rate 32%, 2000+ distributors, quality compliance 100%, buyer retention 67%. Reviews praise the quality, stability, easy building-block assembly and transparent doors; one says assembly is a bit tiring. App shows 400+ sold."
+  },
+  {
+    "id": 29,
+    "platform": "1688",
+    "url": "https://detail.1688.com/offer/722911573716.html",
+    "title_original": "简易鞋架家用门口大容量经济型鞋盒宿舍室内多层鞋子鞋柜收纳神器",
+    "title_en": "Simple Household Entryway Shoe Rack, Large Capacity, Budget Shoe Box for Dorms and Indoor Use, Multi-Tier Shoe Cabinet Storage Organizer",
+    "category": "shoe_rack",
+    "image": "images/29.jpg",
+    "material_en": "Other",
+    "size": "42 × 26 × 90 cm (6-tier, widened)",
+    "size_cm": [
+      45,
+      28,
+      9
+    ],
+    "weight_kg": 1.0,
+    "weight_includes_packaging": true,
+    "attributes": {
+      "Item number": "88 single-row shoe cabinet",
+      "Brand": "乐活时光 (Lehuo Shiguang)",
+      "Processing": "OEM logo labeling",
+      "Tier height": "17.5 cm",
+      "Versions": "Widened (42 cm wide) and standard (27 cm wide)",
+      "Colors": "White, black",
+      "Tiers": "4 to 8",
+      "Function": "Storage",
+      "Model": "Shoe rack",
+      "Specification": "6 tiers",
+      "Installation service": "No"
+    },
+    "moq": 1,
+    "price_tiers_cny": [
+      {
+        "min_qty": 1,
+        "price": 18.5
+      }
+    ],
+    "lead_time_days": null,
+    "customizable": true,
+    "customization_options_en": "OEM logo labeling (LOGO贴牌)",
+    "supplier": {
+      "name_original": "金华市助家日用品有限公司",
+      "name_en": "Jinhua Zhujia Daily Necessities Co., Ltd.",
+      "city": "Jinhua",
+      "badges": [
+        "旗舰店",
+        "源头旗舰",
+        "四星供应链"
+      ],
+      "store_type": null,
+      "seller_type": "factory",
+      "years_active": 17,
+      "taobao_credit_level": null,
+      "service_scores_5pt": null,
+      "positive_review_pct": 90.6,
+      "repurchase_rate_pct": 51,
+      "sales_count": 9000,
+      "sales_count_type": "orders"
+    },
+    "counterfeit_risk": false,
+    "notes_en": "Default variant: 6-tier white widened, ¥18.50; price range ¥11.90–¥25.10, MOQ 1 piece. With first-order coupon (¥5 red packet) final price from ¥6.90. Dropshipping price from ¥11.02. Variant prices (¥) — widened (42 cm wide): 6-tier 18.50, 7-tier 21.80, 8-tier 25.10 (same for white and black); standard (27 cm wide): 4-tier 11.90, 5-tier 13.00, 6-tier 16.30, 7-tier 18.50, 8-tier 21.80 (same for white and black). 16 variants, stock about 80,000–93,000 each. Size/weight table: 57×26×27 cm (40,014 cm³), 1,000 g — dimensions match a flat-packed box, so weight is treated as packed weight. Ships from Jinhua, Zhejiang; shipping from ¥0; estimated delivery about 3 days (within China); return shipping coverage and no-reason returns. Accepts Google Pay, Visa, Apple Pay, World First, Mastercard. App shows 9,000+ sold on 1688 and 12,000+ sold across all platforms (全网销量 1.2万+), 200+ reviews, 20+ positive reviews, product repurchase rate 25.86%, 400+ buyers added to cart. positive_review_pct is the store-level positive review rate (90.6%). Supplier: flagship store, 17 years on 1688, company founded 2009, SGS in-depth certified factory, quality compliance 99.9%, fulfilment rate 99.8%, store repurchase rate 51%, 2,600+ repeat customers, 1,000+ cross-border buyers, #1 in the bookshelf repurchase ranking (source flagship list). Reviews: worth buying, sturdy and practical, will buy another for a son's dorm; fast shipping, great value for money, very good quality. url is the 1688 share short link."
+  },
+  {
+    "id": 30,
+    "platform": "1688",
+    "url": "https://detail.1688.com/offer/1039275698383.html",
+    "title_original": "家用省空间多层窄鞋架 门口简易收纳鞋柜 宿舍小户型入门叠放鞋架",
+    "title_en": "Space-Saving Multi-Tier Narrow Shoe Rack for Home, Simple Doorway Storage Shoe Cabinet, Stackable Entryway Rack for Dorms and Small Apartments",
+    "category": "shoe_rack",
+    "image": "images/30.jpg",
+    "material_en": "PP plastic",
+    "size": "26.5 × 24.5 × 18.3 cm (2-tier)",
+    "size_cm": [
+      27,
+      25,
+      19
+    ],
+    "weight_kg": 0.295,
+    "weight_includes_packaging": false,
+    "attributes": {
+      "Function": "Storage",
+      "Brand": "Other (unbranded)",
+      "Item number": "SJXJ",
+      "Installation service": "Yes",
+      "Processing": "Custom made from sample",
+      "Specification": "Up to 9 tiers",
+      "Colors": "Premium black, classic white",
+      "Design": "Stackable narrow tiers"
+    },
+    "moq": 1,
+    "price_tiers_cny": [
+      {
+        "min_qty": 1,
+        "price": 3.9
+      }
+    ],
+    "lead_time_days": null,
+    "customizable": true,
+    "customization_options_en": "Custom manufacturing from customer samples (来样定制)",
+    "supplier": {
+      "name_original": "义乌市恭映日用百货有限公司",
+      "name_en": "Yiwu Gongying Daily Necessities Co., Ltd.",
+      "city": "Yiwu",
+      "badges": [
+        "三星供应链"
+      ],
+      "store_type": null,
+      "seller_type": "factory",
+      "years_active": 1,
+      "taobao_credit_level": null,
+      "service_scores_5pt": null,
+      "positive_review_pct": null,
+      "repurchase_rate_pct": 31.4,
+      "sales_count": 2000,
+      "sales_count_type": "orders"
+    },
+    "counterfeit_risk": false,
+    "notes_en": "Default variant: premium black 2-tier, ¥3.90; price range ¥3.90–¥18.80, MOQ 1 set. Red packet discount up to ¥5; free sample fee refund on order. Dropshipping price from ¥3.90. Variant prices (¥) — premium black: 2-tier 3.90, 3-tier 6.90, 4-tier 8.90, 5-tier 10.80, 6-tier (standard version) 11.14, 7-tier 14.50, 8-tier 16.90, 9-tier 18.80; classic white: 2-tier 3.90, 3-tier 6.90, 4-tier 8.90, 5-tier 10.80, 6-tier 12.80, 7-tier 14.50, 8-tier 16.50, 9-tier 17.90. Stock about 49,400–50,000 per variant. Product size/weight table (L×W×H cm, weight): 2-tier 26.5×24.5×18.3, 295 g; 3-tier 26.5×24.5×34, 470 g; 4-tier 26.5×24.5×49, 645 g; 5-tier 26.5×24.5×65, 820 g. Marketing claims it takes only 0.26 m² of floor space ('the footprint of a book'). Ships from Jinhua, Zhejiang; shipping from ¥3.50; estimated delivery about 3 days (within China); 7-day no-reason returns, return shipping covered, compensation for quality issues (严选). Accepts Google Pay, Visa, Apple Pay, World First, Mastercard. Product badges: AI Select index 4.6. App shows 2,000+ sold on 1688 and 3,300+ sold across all platforms, 1,600+ positive reviews, 500+ buyers added to cart. Supplier: 1 year on 1688, quality compliance 99.3%, fulfilment rate 100%, store repurchase rate 31.4%; store page: main business home improvement and building materials, AI 3-star supply chain, located in Beiyuan Subdistrict (Yiwu), Zhejiang, 20 products, 182 followers; store has a 'Factory' tab and its listings advertise 源头工厂 (source factory) and 厂家供应 (factory supply), so seller_type is factory. Reviews: very good, tidy and good-looking, easy snap-together installation, great value; practical, space-saving, fast delivery, patient customer service, strongly recommended. Review tags: reasonable price, fast delivery, highly recommended. AI Select index 4.6 ('very good', 1688 big-data certified, updated 28 Nov): quality better than 15% of similar products, price better than 81%, service better than 97%, reputation 100%, merchant credibility 25%. Quality refund rate 0.93%; 48h pickup rate 98.92%; shipping fulfilment 100%; no stock-outs in last 30 days; special VAT invoices supported; upgraded late-shipment compensation; qualifies for 60-day returning-customer price. Last 30 days: 100+ repeat purchases, 80+ add-to-carts, 20+ inquiries, 10+ favorites. Store: 1100+ customers, repurchase rate 31.61% in this report (31.4% on product page), 0 new products in last 180 days. Buyer mix: cross-border 40%, dropshippers 39%, instant retail 10%, wholesale/retail 6%. Seller highlights: space-saving (book-sized footprint), upgraded odorless eco-friendly material, thickened boards, stable and strong load-bearing. url is the 1688 share short link."
+  },
+  {
+    "id": 31,
+    "platform": "Taobao",
+    "url": "https://item.taobao.com/item.htm?id=1089784943670",
+    "title_original": "可堆叠家用塑料盒子鞋架多层装收纳架宿舍玄关简易省空间置物神器",
+    "title_en": "Stackable Household Plastic Box Shoe Rack, Multi-Tier Storage Rack for Dorms and Entryways, Simple Space-Saving Organizer",
+    "category": "shoe_rack",
+    "image": "images/31.jpg",
+    "material_en": "Plastic (thickened PP)",
+    "size": "26.5 × 24.5 × 80.5 cm (6-tier, warm white)",
+    "size_cm": [
+      28,
+      26,
+      30
+    ],
+    "weight_kg": 2.5,
+    "weight_includes_packaging": true,
+    "attributes": {
+      "Brand": "No brand",
+      "Suitable shoe types": "Boots, sneakers, high heels",
+      "Design": "Open stackable tiers, freely combinable (DIY)",
+      "Version": "Upgraded thickened",
+      "Color": "White",
+      "Tiers": "2 to 9",
+      "Model": "Shoe rack – combinable height extension (YX)",
+      "Installation": "Floor-standing",
+      "Place of origin": "Henan (Shangqiu)",
+      "Use": "Entryway, dorm, home"
+    },
+    "moq": null,
+    "price_tiers_cny": [
+      {
+        "min_qty": 1,
+        "price": 25.8
+      }
+    ],
+    "lead_time_days": 2,
+    "customizable": false,
+    "customization_options_en": null,
+    "supplier": {
+      "name_original": "翠屏居",
+      "name_en": "Cuipingju",
+      "city": "Shangqiu",
+      "badges": null,
+      "store_type": "taobao_personal",
+      "seller_type": null,
+      "years_active": null,
+      "taobao_credit_level": "2_crowns",
+      "service_scores_5pt": [
+        4.3,
+        4.4,
+        4.8
+      ],
+      "positive_review_pct": null,
+      "repurchase_rate_pct": null,
+      "sales_count": 6000,
+      "sales_count_type": "orders"
+    },
+    "counterfeit_risk": false,
+    "notes_en": "Default variant: white 6-tier upgraded thickened (most added to cart): list price ¥25.80, final price ¥21.90 after official 15% instant discount (¥3.90 off, 'Warm Renewal Season' promotion ending 2 Dec, 24:00). Variant prices shown in the selector (appear to already include the 15% discount, ¥): white upgraded thickened 2-tier 8.33, 3-tier 12.5, 4-tier 15.9, 5-tier 19.3, 6-tier 21.9, 7-tier 24.2, 8-tier 27.8, 9-tier 30.4 (8 variants). Ships from Shangqiu, Henan; estimated to ship within 12 hours, committed within 48 hours; free express shipping; optional return-shipping insurance; 7-day no-reason returns; promotion price protection. 6,000+ sold across all platforms, 1,000+ reviews (1,000+ positive), 2,318 favorites, 178 repeat customers for this item; store has 3,000 repeat customers in a year; #1 hot-selling shoe rack in the store. Store: rating 4.6, 1,790 followers; scores: item quality 4.3 (medium), logistics speed 4.4 (medium), service 4.8 (high); 88VIP positive review rate 92%; ships within 2 days on average; customer service replies in 14 s on average; 1,000 repeat customers in last 90 days; 30,000+ items sold in last 7 days. store_type set to taobao_personal because no Tmall or enterprise label is visible. Review tags: easy installation (34), easy to assemble (34), very stable (15). Reviews: fast delivery, 9-tier is really tall, fine for daily use; nicer than expected, feels thick, doesn't take space at the door, good value. Buyer Q&A (negative): not sturdy, arrived crushed and the replacement was crushed too; not refined, has a smell, tiers narrow and low so wider or taller shoes don't fit."
+  },
+  {
+    "id": 32,
+    "platform": "Taobao",
+    "url": "https://item.taobao.com/item.htm?id=1037858289375",
+    "title_original": "鞋架宿舍小型简易桌下门口多层家用2026新款爆款鞋柜鞋子收纳神器",
+    "title_en": "Small Simple Shoe Rack for Dorms, Under-Desk and Doorway, Multi-Tier Household Shoe Cabinet Storage Organizer, 2026 Bestseller",
+    "category": "shoe_rack",
+    "image": "images/32.jpg",
+    "material_en": "Metal (thickened steel tubes)",
+    "size": "45 × 19 × 40 cm (black 3-tier, from product image)",
+    "size_cm": [
+      47,
+      20,
+      6
+    ],
+    "weight_kg": 0.8,
+    "weight_includes_packaging": true,
+    "attributes": {
+      "Structure": "Metal frame",
+      "Style": "Simple modern",
+      "Suitable shoe types": "Boots, sneakers",
+      "Brand": "No brand",
+      "Model": "Shoe rack",
+      "Design element": "Designer design",
+      "Use": "Dorm, home doorway",
+      "Extra function": "Detachable",
+      "Installation": "Floor-standing, easy assembly; tools, manual and video provided",
+      "Pattern": "Solid color",
+      "Fits in a taxi": "Yes",
+      "Positioning": "Budget",
+      "Place of origin": "Zhejiang",
+      "Capacity": "2 pairs per tier",
+      "Colors": "Oreo black, milk-foam white"
+    },
+    "moq": null,
+    "price_tiers_cny": [
+      {
+        "min_qty": 1,
+        "price": 12.57
+      }
+    ],
+    "lead_time_days": 1,
+    "customizable": false,
+    "customization_options_en": null,
+    "supplier": {
+      "name_original": "淘工厂·官方国货甄选",
+      "name_en": "Taobao Factory – Official Domestic Goods Selection",
+      "city": "Jinhua",
+      "badges": [
+        "淘工厂"
+      ],
+      "store_type": "taobao_personal",
+      "seller_type": "factory",
+      "years_active": null,
+      "taobao_credit_level": null,
+      "service_scores_5pt": null,
+      "positive_review_pct": null,
+      "repurchase_rate_pct": null,
+      "sales_count": 30000,
+      "sales_count_type": "orders"
+    },
+    "counterfeit_risk": false,
+    "notes_en": "Default variant: Oreo black 3-tier H style, 42 cm long, thickened steel tubes (store manager's pick): list price ¥12.57, final flash-sale price ¥8.80 (Taobao flash sale, ¥3.77 off). Further discounts: factory subsidy coupon ¥5 off ¥50, 3% off for 2 items. 21 variants, flash-sale prices (¥, same for black and white): 3-tier 42 cm 8.8, 52 cm 10.8, 62 cm 12.8; 4-tier 42 cm 14.8, 52 cm 15.8, 62 cm 16.8; 5-tier 42 cm 17.8, 52 cm 18.1, 62 cm 18.8, 72 cm 21.8; plus a simple 2-tier rack ¥5.01. Size note: the default variant name says 42 cm long, but the product image for black 3-tier shows 45 × 19 × 40 cm; size_cm uses the image. Sold through Taobao Factory (淘工厂), Taobao's official factory-direct channel (officially operated, origin traceability, return shipping insurance); the actual factory name is not shown, so the supplier fields describe the channel. store_type follows the rule 'any other Taobao shop' and seller_type is factory because of the Taobao Factory label. Channel stats (not this seller): 300M annual buyers, 110M followers, 120M annual repeat customers, 9.58M positive reviews. Ships from Jinhua, Zhejiang; ships tomorrow, delivered the day after (within China); free shipping; return insurance (退货宝); 15-day price protection; 7-day no-reason returns/exchanges. 30,000+ sold, 2,000+ reviews (2,000+ positive), 7,000+ reviews on the same style, 3,697 favorites, 415 repeat customers, 4,000+ interested; #1 repurchased shoe rack in the store; #5 in Taobao Factory shoe storage rack positive-review ranking; #3 in shoe rack positive-review ranking (channel listing). Review tags: easy installation (201), easy to assemble (201), very stable (174); same style: great value (266), good installed result (184), very good quality (152). Reviews: space-saving, bought two for a child's dorm, roommates like it; tidy, good height, sturdy; large capacity; easy assembly, thick sturdy material, no wobble, smooth finish."
+  },
+  {
+    "id": 33,
+    "platform": "Taobao",
+    "url": "https://item.taobao.com/item.htm?id=1087498446022",
+    "title_original": "免安装折叠鞋架宿舍小型简易桌下门口多层家用鞋柜鞋子收纳置物柜",
+    "title_en": "No-Assembly Folding Shoe Rack, Small Simple Multi-Tier Rack for Dorms, Under-Desk and Doorway, Household Shoe Storage Cabinet",
+    "category": "shoe_rack",
+    "image": "images/33.jpg",
+    "material_en": "Bamboo (moso bamboo, spray-painted)",
+    "size": "70 × 25 × 45 cm (black 3-tier)",
+    "size_cm": [
+      72,
+      27,
+      12
+    ],
+    "weight_kg": 3.0,
+    "weight_includes_packaging": true,
+    "attributes": {
+      "Structure": "Foldable X-frame, no assembly (pull open to use)",
+      "Style": "Simple modern",
+      "Suitable shoe types": "Boots, sneakers, high heels",
+      "Adjustable tier height": "No",
+      "Brand": "mAFOUm",
+      "Model": "MA528618",
+      "Design element": "Designer design, modular",
+      "Use": "Cloakroom, bedroom, dorm",
+      "Connection": "Screw-fixed",
+      "Surface finish": "Spray paint",
+      "Mobility": "No wheels",
+      "Package volume": "0.1 m³",
+      "Fits in a taxi": "Yes",
+      "Delivery area": "Nationwide (China)",
+      "Place of origin": "Qingyuan County, Lishui, Zhejiang",
+      "Colors": "Black, white, natural wood"
+    },
+    "moq": null,
+    "price_tiers_cny": [
+      {
+        "min_qty": 1,
+        "price": 50.0
+      }
+    ],
+    "lead_time_days": 1,
+    "customizable": false,
+    "customization_options_en": null,
+    "supplier": {
+      "name_original": "MAFOUM旗舰店",
+      "name_en": "MAFOUM Flagship Store",
+      "city": "Lishui",
+      "badges": [
+        "天猫"
+      ],
+      "store_type": "tmall_flagship",
+      "seller_type": "brand_official",
+      "years_active": null,
+      "taobao_credit_level": null,
+      "service_scores_5pt": [
+        4.5,
+        4.7,
+        4.8
+      ],
+      "positive_review_pct": 93,
+      "repurchase_rate_pct": null,
+      "sales_count": 40000,
+      "sales_count_type": "orders"
+    },
+    "counterfeit_risk": false,
+    "notes_en": "Default variant: black 3-tier, 70 cm long (no assembly, foldable, damage compensation): list price ¥50, final price ¥30.40 (Taobao flash sale, limited-time subsidy ¥19.60). 36 variants, prices shown in selector (¥): black 50 cm: 3-tier 22.42 (recent bestseller), 4-tier 44.65, 5-tier 52.14, 6-tier 63.88; black 70 cm: 3-tier 30.4, 4-tier 49.89, 5-tier 62.53, 6-tier 74.26; black 100 cm: 3-tier 54, 4-tier 62.82, 5-tier 77.43, 6-tier 90.7; white: 2-tier 50 cm 29.5, 3-tier 50 cm 39.9, 3-tier 70 cm 49.89, 4-tier 50 cm 56.45, 4-tier 70 cm 66.63, 4-tier 100 cm 76.82, 5-tier 50 cm 76.82, 5-tier 70 cm 84.15, 5-tier 100 cm 94.35, 6-tier 70 cm 104.55, 6-tier 100 cm 114.17; natural wood: 2-tier 50 cm 23.98, 3-tier 50 cm 30.41, 3-tier 70 cm 39.9, 3-tier 100 cm 54, 4-tier 50 cm 44.66, 4-tier 70 cm 47.54, 4-tier 100 cm 67.04, 5-tier 50 cm 52.14, 5-tier 70 cm 58.57, 5-tier 100 cm 72.57, 6-tier 50 cm 59.42, 6-tier 70 cm 69.61, 6-tier 100 cm 90.7. Gifts with purchase: 3-year quality warranty, installation tool, return shipping insurance. Optional Tmall replacement service: 1 year ¥4.9, 2 years ¥8. Ships from Lishui, Zhejiang; estimated to ship within 11 hours, delivered the day after (within China); free shipping; 15-day price protection; pays 4× if counterfeit; 7-day no-reason returns/exchanges. 40,000+ sold across all platforms, 58 reviews, 181 favorites, 900+ added to cart, 2,000+ visitors in last 7 days; #1 hot-selling shoe rack in the store. Store: Tmall, rating 4.7, 40 followers; item quality 4.5 (medium, positive rate 93%), logistics 4.7 (high, on-time shipping 99%), service 4.8 (high, customer service replies in 23 s on average); 2,000 88VIP buyers added to cart in half a year; 100,000 searches in last 7 days. Review tags: sensible design (4), no noticeable smell (2), large capacity (2), cozy style (1). Reviews: no assembly needed, just pull open; sturdy frame, doesn't wobble when full; enough space between tiers for thick-soled shoes and ankle boots; good value, easy to set up, would buy again."
+  },
+  {
+    "id": 34,
+    "platform": "Yiwugo",
+    "url": "http://www.yiwugo.com/product/detail/949931164.html",
+    "title_original": "鞋架子家用宿舍门口简易鞋架批发多层防尘收纳鞋柜小型组装鞋架",
+    "title_en": "Simple Household Shoe Rack for Dorms and Doorways, Wholesale Multi-Tier Dustproof Storage Shoe Cabinet, Small Assembled Rack",
+    "category": "shoe_rack",
+    "image": "images/34.jpg",
+    "material_en": "Thickened steel tubes (per variant image captions)",
+    "size": "45 × 23 × 58 cm (4-tier small, black)",
+    "size_cm": [
+      48,
+      25,
+      8
+    ],
+    "weight_kg": 1.3,
+    "weight_includes_packaging": true,
+    "attributes": {
+      "Origin": "China",
+      "Applicable users": "Universal",
+      "In stock": "Yes",
+      "Sales area": "Domestic and foreign trade",
+      "Style": "Universal",
+      "Features": "Thickened material, strong load-bearing, multi-tier storage, dustproof and waterproof, no-nail installation, multiple styles",
+      "Colors": "Black, white, gold",
+      "Tiers / widths": "4 or 5 tiers; 45, 60 or 75 cm wide",
+      "Tier spacing": "14 cm",
+      "Frame": "Thickened steel tubes, same color as the brackets"
+    },
+    "moq": 1,
+    "price_tiers_cny": [
+      {
+        "min_qty": 1,
+        "price": 17.88
+      }
+    ],
+    "lead_time_days": 2,
+    "customizable": null,
+    "customization_options_en": null,
+    "supplier": {
+      "name_original": "利炎贸易",
+      "name_en": "Liyan Trading",
+      "city": "Yiwu",
+      "badges": [],
+      "store_type": "yiwugo_online_only",
+      "seller_type": "trader",
+      "years_active": 15,
+      "taobao_credit_level": null,
+      "service_scores_5pt": null,
+      "positive_review_pct": null,
+      "repurchase_rate_pct": null,
+      "sales_count": 693,
+      "sales_count_type": "orders"
+    },
+    "counterfeit_risk": false,
+    "notes_en": "Default variant: 4 tiers, 45 cm, black: ¥17.88; price range ¥17.88–¥25.56, MOQ 1 set. Variant prices (¥, same for black and white): 4-tier 45 cm 17.88; 4-tier 60 cm 19.80; 5-tier 45 cm 21.36; 5-tier 60 cm 23.52; 5-tier 75 cm 25.56 (also in gold). Default variant assembled size 45×23×58 cm (L×W×H), 14 cm between tiers. Product weight 0.5 kg per set (shipping info). Ships from Jinhua, Zhejiang; express from ¥6 (within Zhejiang: ¥6 first kg, ¥1 each extra kg); ships within 48 hours (average 45 hours), compensation if late; 7-day no-reason returns (not for wholesale or custom orders); invoices available; instant refund if cancelled within 12 hours before shipping. 693 sets sold, 13 order reviews (the visible one has no text). Supplier: Liyan Trading (利炎贸易), 15 years on Yiwugo, address in Beiyuan Subdistrict, Yiwu (a residential/office address, no market stall number shown, so store_type is yiwugo_online_only); main products T-shirts, daily necessities, accessories, toys and clothing, so seller_type is trader. Product images carry the watermark of another company, 义乌市唯奕家居用品有限公司 (Yiwu Weiyi Home Products Co., Ltd.), likely the manufacturer."
+  },
+  {
+    "id": 35,
+    "platform": "Yiwugo",
+    "url": "http://www.yiwugo.com/product/detail/932447007.html",
+    "title_original": "简易鞋架拖鞋落地鞋柜隔板分层架鞋托门口家用放鞋省空间收纳鞋架",
+    "title_en": "Simple Stackable Shoe Rack Module, Floor-Standing Slipper and Shoe Divider Shelf for Doorways, Space-Saving Household Shoe Storage",
+    "category": "shoe_rack",
+    "image": "images/35.jpg",
+    "material_en": "PP plastic",
+    "size": "24 × 26.5 × 15 cm (single module)",
+    "size_cm": [
+      25,
+      27,
+      16
+    ],
+    "weight_kg": 0.4,
+    "weight_includes_packaging": true,
+    "attributes": {
+      "Product name": "Combination shoe rack",
+      "Brand (on images)": "JaJaUN 家家优纳",
+      "Design": "Open modular units that snap together side by side and on top of each other (double-sided clips)",
+      "Color": "Grey-white",
+      "Packs": "1 unit, 4-pack (1 column × 4 tiers), 6-pack (2 columns × 3 tiers)",
+      "Tier height": "14.3 cm",
+      "Packaging": "Product label on the bottom, packed bare in a carton",
+      "Water resistant": "Yes (washable, shown being rinsed)"
+    },
+    "moq": 20,
+    "price_tiers_cny": [
+      {
+        "min_qty": 20,
+        "price": 6.6
+      }
+    ],
+    "lead_time_days": 3,
+    "customizable": null,
+    "customization_options_en": null,
+    "supplier": {
+      "name_original": "柏雅收纳",
+      "name_en": "Baiya Storage",
+      "city": "Yiwu",
+      "badges": null,
+      "store_type": "yiwugo_physical_stall",
+      "seller_type": null,
+      "years_active": 15,
+      "taobao_credit_level": null,
+      "service_scores_5pt": null,
+      "positive_review_pct": null,
+      "repurchase_rate_pct": null,
+      "sales_count": null,
+      "sales_count_type": null
+    },
+    "counterfeit_risk": false,
+    "notes_en": "Default variant: single module (1只装), grey-white, ¥6.60 (price shown in the share link). Price range ¥6.60–¥40.57, MOQ 20 sets. Variant prices (¥): 1 unit 6.60; 4-pack (1 column × 4 tiers) 26.47; 6-pack (2 columns × 3 tiers) 40.57. Sizes: single unit 24×26.5×15 cm; 6-pack assembled 48.5×26×43 cm (each column 24.3 cm wide, 14.3 cm per tier). Weights: 4-pack net about 1,044 g, gross 1,260 g with carton (carton 30×27×13 cm); 6-pack net 1,636 g, gross 1,881 g (carton 30×27×18 cm); single-unit weight not given (shipping info lists 1 kg per set). Ships from Jinhua, Zhejiang; express from ¥8 (within Zhejiang: ¥8 for the first 5 sets, ¥4 per extra 5 sets); ships within 72 hours, compensation if late; 7-day no-reason returns for retail (not for wholesale or custom orders); invoices available; instant refund within 12 hours before shipping. Supplier: 柏雅收纳 (Baiya Storage), 15 years on Yiwugo with a diamond icon (badge name not shown), physical stall at Yiwu International Trade City District 4, Gate 76, 2nd floor, Street 26, No. 36739; 817 followers, 2,485 products, 238 store reviews; store photos show a general storage and kitchenware stall; 360° store tour and video available. Seller type not stated. Product sales count not shown."
+  },
+  {
+    "id": 36,
+    "platform": "Yiwugo",
+    "url": "http://www.yiwugo.com/product/detail/950604291.html",
+    "title_original": "免安装鞋架门口鞋柜收纳防尘租房家用经济型简易鞋架子多层省空间",
+    "title_en": "No-Assembly Bamboo Shoe Rack, Doorway Shoe Cabinet Storage for Rentals and Homes, Budget Simple Multi-Tier Space-Saving Rack",
+    "category": "shoe_rack",
+    "image": "images/36.jpg",
+    "material_en": "Bamboo (moso bamboo, 高山楠竹)",
+    "size": "50 × 23.8 × 30 cm (2-tier, 50 cm)",
+    "size_cm": [
+      52,
+      25,
+      10
+    ],
+    "weight_kg": 1.3,
+    "weight_includes_packaging": true,
+    "attributes": {
+      "Design": "Foldable, no assembly: pull open in 3 seconds",
+      "Tier height": "14 cm",
+      "Capacity": "2–3 pairs per tier (50 cm)",
+      "Colors": "Natural wood, camellia brown, black, cream grey, moonlight white, sunset pink",
+      "Sizes": "2 to 6 tiers; 50, 70, 80 or 90 cm wide",
+      "Warranty": "1 year",
+      "Origin": "China",
+      "Trade type": "Domestic and foreign trade",
+      "Imported": "No",
+      "Patent": "No",
+      "Own brand available for licensing": "No",
+      "Certifications shown": "CBS (China Bamboo Society) certified unit, national high-tech certificate, FSC, SGS"
+    },
+    "moq": 1,
+    "price_tiers_cny": [
+      {
+        "min_qty": 1,
+        "price": 21.33
+      }
+    ],
+    "lead_time_days": 2,
+    "customizable": true,
+    "customization_options_en": "Export carton packing with shipping marks; custom products available (custom orders have no free shipping and no returns)",
+    "supplier": {
+      "name_original": "青青商铺",
+      "name_en": "Qingqing Store",
+      "city": "Jinhua",
+      "badges": null,
+      "store_type": "yiwugo_online_only",
+      "seller_type": null,
+      "years_active": 9,
+      "taobao_credit_level": null,
+      "service_scores_5pt": null,
+      "positive_review_pct": null,
+      "repurchase_rate_pct": null,
+      "sales_count": null,
+      "sales_count_type": null
+    },
+    "counterfeit_risk": false,
+    "notes_en": "Default variant: 2-tier 50 cm natural wood (no assembly, 1-year warranty): ¥21.33. Price range ¥21.33–¥90.14, MOQ 1 piece. Variant prices captured (¥): 2-tier 50 cm natural/camellia/black 21.33, pink 22.45; 3-tier 50 cm natural/camellia/black 33.73, cream grey/moonlight white/pink 39.36; 3-tier 70 cm natural/camellia/black 45.01, cream grey/moonlight white 50.65; larger variants (4–6 tiers, up to 90 cm) not captured. Spec table (variant: package L×W×H, weight): 2-tier 50 cm 52.5×42×5 cm, 1.3 kg; 3-tier 50 cm 57.5×52.5×5, 2 kg; 3-tier 70 cm 70.7×57.3×5, 2.6 kg; 4-tier 50 cm 72.5×52.5×5, 2.45 kg; 4-tier 70 cm 72.7×70.8×5, 3.3 kg; 5-tier 50 cm 87.5×52.5×5, 3.05 kg; 5-tier 70 cm 87.5×70.8×5, 4.01 kg; 5-tier 80 cm 87.5×80.8×5, 4.25 kg; 5-tier 90 cm 90.8×87.5×5, 4.5 kg; 6-tier 50 cm 102.5×52.5×5, 3.71 kg; 6-tier 70 cm 102.5×70.8×5, 4.75 kg; 6-tier 80 cm 102.5×80.8×5, 4.8 kg; 6-tier 90 cm 102.5×90.8×5, 5 kg; tier height 14 cm. weight_kg uses the table weight next to the package size (treated as packed weight); the shipping panel lists a generic 0.5 kg per piece. Ships from Jinhua, Zhejiang; express from ¥6 (within Zhejiang: ¥6 first kg, ¥2 each extra kg); ships within 48 hours, compensation if late; 7-day no-reason returns (seller pays shipping for damage or wrong items, buyer pays for change of mind; not for wholesale or custom orders); invoices available; instant refund within 12 hours before shipping. Seller images: the company says it has specialised in bamboo home products for 15 years, supports one-piece dropshipping with free nationwide shipping (except remote regions and Hong Kong, Macau, Taiwan), high capacity and volume discounts; free replacement for damage. Supplier: 青青商铺 (Qingqing Store), 9 years on Yiwugo with a gold icon (badge name not shown), 2,384 followers, 2,323 products, 60,298 store reviews; address in Xiaoshun Town, Jindong District, Jinhua (no market stall number, so yiwugo_online_only). The store also sells children's shoes and slippers and its photo shows a toy shop, so seller_type is left null (not stated). Product sales count not shown."
+  },
+  {
+    "id": 101,
+    "platform": "Yiwugo",
+    "url": "https://www.yiwugo.com/product/detail/984569910.html",
+    "title_original": "厂家批发eva瑜伽垫运动健身垫便携舞蹈练功垫户外野餐垫跨境专供",
+    "title_en": "Factory wholesale EVA yoga mat, portable fitness / dance / outdoor picnic mat, for cross-border export",
+    "category": "yoga_mat",
+    "image": "images/101.jpg",
+    "material_en": "EVA",
+    "size": "173*61*4mm",
+    "size_cm": [
+      62,
+      12,
+      12
+    ],
+    "weight_kg": 0.6,
+    "weight_includes_packaging": true,
+    "attributes": {
+      "thickness_options": "4 / 5 / 6 / 8 mm",
+      "pattern": "Floral (plant motif)",
+      "colors": "Pink, purple, blue, green, black",
+      "origin": "Zhejiang",
+      "main_downstream_platforms": "eBay, Amazon, Wish, AliExpress",
+      "main_sales_regions": "Europe, South America, North America",
+      "brand": "None"
+    },
+    "moq": 240,
+    "price_tiers_cny": [
+      {
+        "min_qty": 240,
+        "price": 8.5
+      }
+    ],
+    "lead_time_days": 7,
+    "customizable": true,
+    "customization_options_en": null,
+    "supplier": {
+      "name_original": "盛弘体育用品",
+      "name_en": "Shenghong Sporting Goods",
+      "city": "Yiwu",
+      "badges": null,
+      "store_type": "yiwugo_physical_stall",
+      "seller_type": "factory",
+      "years_active": 4,
+      "taobao_credit_level": null,
+      "service_scores_5pt": null,
+      "positive_review_pct": null,
+      "repurchase_rate_pct": null,
+      "sales_count": null,
+      "sales_count_type": null
+    },
+    "counterfeit_risk": false,
+    "notes_en": "Price shown as range 8.50-12.50 CNY by thickness: 173x61x4mm 8.50 (default, used here), 5mm 9.50, 6mm 10.50, 8mm 12.50. The spec table also lists size 183cm x 61cm and thickness 6, which conflicts with the variant sizes. Seller type based on the title claim 厂家批发 (factory wholesale). Lead time = shipping commitment 'ships within 7 days'. Express shipping from 5 CNY. Ships from Jinhua, Zhejiang. Stall: Yiwu International Trade City District 3, Gate 65, 2F, Street 3, No. 25387."
+  },
+  {
+    "id": 102,
+    "platform": "Yiwugo",
+    "url": "https://www.yiwugo.com/product/detail/975246218.html",
+    "title_original": "TPE双色瑜伽垫男女士健身垫双面防滑无味初学者舞蹈跑步多功能垫",
+    "title_en": "TPE two-tone yoga mat, double-sided non-slip, odorless, multi-purpose fitness mat for beginners",
+    "category": "yoga_mat",
+    "image": "images/102.jpg",
+    "material_en": "TPE",
+    "size": "61x183x6mm",
+    "size_cm": [
+      62,
+      15,
+      15
+    ],
+    "weight_kg": 0.9,
+    "weight_includes_packaging": true,
+    "attributes": {
+      "thickness_listed": "6 mm / 8 mm",
+      "weight_range": "600-800 g",
+      "colors": "Random",
+      "origin": "Dongguan",
+      "surface": "Double-sided non-slip"
+    },
+    "moq": 1,
+    "price_tiers_cny": [
+      {
+        "min_qty": 1,
+        "price": 18.0
+      }
+    ],
+    "lead_time_days": 2,
+    "customizable": true,
+    "customization_options_en": null,
+    "supplier": {
+      "name_original": "东莞尚善防滑垫",
+      "name_en": "Dongguan Shangshan Non-slip Mats",
+      "city": "Yiwu",
+      "badges": null,
+      "store_type": "yiwugo_physical_stall",
+      "seller_type": null,
+      "years_active": 15,
+      "taobao_credit_level": null,
+      "service_scores_5pt": null,
+      "positive_review_pct": null,
+      "repurchase_rate_pct": null,
+      "sales_count": 13,
+      "sales_count_type": "reviews"
+    },
+    "counterfeit_risk": false,
+    "notes_en": "Weight only given as a range (600-800 g), so weight_kg left null. Page also shows 89 units sold. Colors shipped at random. Lead time = shipping commitment 'ships within 48 hours' (average 69 hours). Shipping cost to be negotiated. Ships from Jinhua, Zhejiang. Shop notice says it supplies export trade. Stall: Yiwu International Trade City District 4, Gate 77, 2F, Street 3, No. 34797."
+  },
+  {
+    "id": 103,
+    "platform": "Yiwugo",
+    "url": "https://www.yiwugo.com/product/detail/929515154.html",
+    "title_original": "雅美PVC瑜伽垫无气味健身垫加厚软底瑜伽垫防滑垫",
+    "title_en": "Yamei PVC yoga mat, odorless, thickened soft-bottom non-slip fitness mat",
+    "category": "yoga_mat",
+    "image": "images/103.jpg",
+    "material_en": "PVC",
+    "size": null,
+    "size_cm": [
+      62,
+      15,
+      15
+    ],
+    "weight_kg": 1.2,
+    "weight_includes_packaging": true,
+    "attributes": {
+      "features": "Odorless, thickened, soft bottom, non-slip"
+    },
+    "moq": 1000,
+    "price_tiers_cny": [
+      {
+        "min_qty": 1000,
+        "price": 27.0
+      },
+      {
+        "min_qty": 10000,
+        "price": 25.0
+      }
+    ],
+    "lead_time_days": 7,
+    "customizable": true,
+    "customization_options_en": "Made to customer sample (来样定做), per shop notice",
+    "supplier": {
+      "name_original": "雅美防滑垫日用品工厂",
+      "name_en": "Yamei Non-slip Mat Daily Goods Factory",
+      "city": "Yiwu",
+      "badges": null,
+      "store_type": "yiwugo_physical_stall",
+      "seller_type": null,
+      "years_active": 15,
+      "taobao_credit_level": null,
+      "service_scores_5pt": null,
+      "positive_review_pct": null,
+      "repurchase_rate_pct": null,
+      "sales_count": 4,
+      "sales_count_type": "reviews"
+    },
+    "counterfeit_risk": false,
+    "notes_en": "No spec table on the page: size, thickness and weight not shown. Material taken from the title. Seller type left null because the shop name says 工厂 (factory) but the shop notice calls it 雅美日用品商行 (trading firm). Page also shows 24 units sold. Lead time = shipping commitment 'ships within 7 days'. Shipping cost to be negotiated. Ships from Jinhua, Zhejiang. Stall: Yiwu International Trade City District 4, Gate 85, 2F, Street 2, No. 35648."
+  },
+  {
+    "id": 104,
+    "platform": "Yiwugo",
+    "url": "https://www.yiwugo.com/product/detail/972835432.html",
+    "title_original": "天然软木橡胶瑜伽垫厂家批发隔音垫体位线运动垫可折叠舞蹈健身垫",
+    "title_en": "Natural cork and rubber yoga mat with alignment lines, foldable, factory wholesale",
+    "category": "yoga_mat",
+    "image": "images/104.jpg",
+    "material_en": "Natural cork + rubber",
+    "size": "183*66*5mm",
+    "size_cm": [
+      67,
+      14,
+      14
+    ],
+    "weight_kg": 2.3,
+    "weight_includes_packaging": true,
+    "attributes": {
+      "brand": "Yongjin (甬金)",
+      "thickness": "5 mm",
+      "included": "Yoga mat bag",
+      "alignment_lines": "Yes",
+      "foldable": "Yes",
+      "origin": "Cixi, Zhejiang",
+      "item_no": "057"
+    },
+    "moq": 50,
+    "price_tiers_cny": [
+      {
+        "min_qty": 50,
+        "price": 80.0
+      }
+    ],
+    "lead_time_days": 2,
+    "customizable": true,
+    "customization_options_en": "Custom logo engraving; customized items cannot be returned",
+    "supplier": {
+      "name_original": "义乌市和谐地毯有限公司",
+      "name_en": "Yiwu Hexie Carpet Co., Ltd.",
+      "city": "Yiwu",
+      "badges": null,
+      "store_type": "yiwugo_physical_stall",
+      "seller_type": "factory",
+      "years_active": 14,
+      "taobao_credit_level": null,
+      "service_scores_5pt": null,
+      "positive_review_pct": null,
+      "repurchase_rate_pct": null,
+      "sales_count": null,
+      "sales_count_type": null
+    },
+    "counterfeit_risk": false,
+    "notes_en": "Weight listed as 'ask customer service'. Shop notice says it sells direct from its own factory (running for 10 years) and offers drop-shipping. Lead time = shipping commitment 'ships within 48 hours'. Shipping cost to be negotiated. Stall: Yiwu International Trade City District 4, Gate 79, 5F, Street 6, No. 50683."
+  },
+  {
+    "id": 105,
+    "platform": "Yiwugo",
+    "url": "https://www.yiwugo.com/product/detail/976582619.html",
+    "title_original": "跨境新款Z5Mini防水降噪蓝牙音箱迷你户外低音炮炫彩灯光蓝牙音箱",
+    "title_en": "New Z5 Mini waterproof noise-reduction Bluetooth speaker, mini outdoor subwoofer with colorful lights",
+    "category": "bluetooth_speaker",
+    "image": "images/105.jpg",
+    "material_en": "ABS",
+    "size": "85*85*118 mm",
+    "size_cm": [
+      12,
+      12,
+      15
+    ],
+    "weight_kg": 0.35,
+    "weight_includes_packaging": true,
+    "attributes": {
+      "brand": "Unbranded (中性)",
+      "connection": "Bluetooth",
+      "frequency_response": "100 Hz - 20 kHz",
+      "signal_to_noise_ratio": ">= 70 dB",
+      "speakers": "2",
+      "range": "10 m",
+      "launch_date": "June 2022",
+      "colors": "Black, grey, dark grey"
+    },
+    "moq": 200,
+    "price_tiers_cny": [
+      {
+        "min_qty": 200,
+        "price": 16.5
+      },
+      {
+        "min_qty": 1000,
+        "price": 15.7
+      },
+      {
+        "min_qty": 5000,
+        "price": 14.5
+      }
+    ],
+    "lead_time_days": 2,
+    "customizable": null,
+    "customization_options_en": null,
+    "supplier": {
+      "name_original": "义乌市韵音数码科技有限公司（韵音电子）",
+      "name_en": "Yiwu Yunyin Digital Technology Co., Ltd. (Yunyin Electronics)",
+      "city": "Yiwu",
+      "badges": null,
+      "store_type": "yiwugo_physical_stall",
+      "seller_type": "factory",
+      "years_active": 2,
+      "taobao_credit_level": null,
+      "service_scores_5pt": null,
+      "positive_review_pct": null,
+      "repurchase_rate_pct": null,
+      "sales_count": null,
+      "sales_count_type": null
+    },
+    "counterfeit_risk": false,
+    "notes_en": "All three colors at the same price. Shop notice says it is a factory store from Dongguan, Guangdong, producing speakers and earphones for 12 years; the Yiwugo shop itself is 2 years old. Lead time = shipping commitment 'ships within 48 hours'. Shipping cost to be negotiated. Ships from Jinhua, Zhejiang. Stall: Yiwu International Trade City District 6, Gate 158, 3F, Street 3, No. 73913."
+  },
+  {
+    "id": 106,
+    "platform": "Yiwugo",
+    "url": "https://www.yiwugo.com/product/detail/981529896.html",
+    "title_original": "包布 外贸蓝牙音箱 跨境蓝牙音箱蓝牙音箱 音箱小蓝牙音箱",
+    "title_en": "Fabric-covered small Bluetooth speaker for export",
+    "category": "bluetooth_speaker",
+    "image": "images/106.jpg",
+    "material_en": "Fabric-covered",
+    "size": null,
+    "size_cm": [
+      14,
+      10,
+      10
+    ],
+    "weight_kg": 0.4,
+    "weight_includes_packaging": true,
+    "attributes": {
+      "model": "SU-621",
+      "sales_unit": "Sold by carton of 50 pcs"
+    },
+    "moq": 50,
+    "price_tiers_cny": [
+      {
+        "min_qty": 50,
+        "price": 22.0
+      },
+      {
+        "min_qty": 500,
+        "price": 21.0
+      }
+    ],
+    "lead_time_days": null,
+    "customizable": null,
+    "customization_options_en": null,
+    "supplier": {
+      "name_original": "义乌市尼好SANOOK电器有限公司",
+      "name_en": "Yiwu Nihao SANOOK Electrical Appliances Co., Ltd.",
+      "city": "Yiwu",
+      "badges": null,
+      "store_type": "yiwugo_physical_stall",
+      "seller_type": null,
+      "years_active": 5,
+      "taobao_credit_level": null,
+      "service_scores_5pt": null,
+      "positive_review_pct": null,
+      "repurchase_rate_pct": null,
+      "sales_count": null,
+      "sales_count_type": null
+    },
+    "counterfeit_risk": false,
+    "notes_en": "No spec table on the page: size, weight, power and battery not shown. Material taken from the title (包布 = fabric-covered). Prices are warehouse pick-up prices, excluding shipping. Export-only product; shop says all items come with EU plugs by default. Delivery 'at the agreed time', so no lead time. Ships from Huizhou, Guangdong. Stall: Yiwu International Trade City District 2, Gate 30, 3F, Street 8, No. 17295."
+  },
+  {
+    "id": 107,
+    "platform": "Yiwugo",
+    "url": "https://www.yiwugo.com/product/detail/987481328.html",
+    "title_original": "音响蓝牙音箱便携式插卡音响低音炮户外防水音箱高音质",
+    "title_en": "Portable waterproof Bluetooth speaker with card slot, outdoor subwoofer, high sound quality",
+    "category": "bluetooth_speaker",
+    "image": "images/107.jpg",
+    "material_en": "Plastic",
+    "size": "72.6mm*72.9mm*178.7mm",
+    "size_cm": [
+      10,
+      10,
+      21
+    ],
+    "weight_kg": 0.49,
+    "weight_includes_packaging": false,
+    "attributes": {
+      "brand": "T&G",
+      "model": "TG157",
+      "bluetooth_version": "5.0",
+      "waterproof_rating": "IPX4",
+      "battery": "1200 mAh, 3.7 V",
+      "playtime": "About 3 h at normal volume",
+      "power": "2 x 5 W (4 ohm)",
+      "speaker_size": "45 mm",
+      "frequency_response": "100 Hz - 20 kHz",
+      "playback": "USB stick, TF card, AUX, FM radio",
+      "hands_free_calls": "Yes",
+      "carton": "50 pcs, 40.5 x 38.3 x 42.2 cm, 28.9 kg"
+    },
+    "moq": 2,
+    "price_tiers_cny": [
+      {
+        "min_qty": 2,
+        "price": 33.32
+      },
+      {
+        "min_qty": 999,
+        "price": 32.13
+      },
+      {
+        "min_qty": 4999,
+        "price": 30.94
+      }
+    ],
+    "lead_time_days": 3,
+    "customizable": null,
+    "customization_options_en": null,
+    "supplier": {
+      "name_original": "义乌忱途贸易商行",
+      "name_en": "Yiwu Chentu Trading Firm",
+      "city": "Yiwu",
+      "badges": null,
+      "store_type": "yiwugo_online_only",
+      "seller_type": "trader",
+      "years_active": 5,
+      "taobao_credit_level": null,
+      "service_scores_5pt": null,
+      "positive_review_pct": null,
+      "repurchase_rate_pct": null,
+      "sales_count": null,
+      "sales_count_type": null
+    },
+    "counterfeit_risk": false,
+    "notes_en": "Five colors (grey, black, red, blue, green), all at the same price. Spec table says SNR >= 95 dB and the description says >= 90 dB; the description's 150 Hz-20 kHz also differs from the table's 100 Hz-20 kHz. Weight 490 g is the unit weight. Lead time = shipping commitment 'ships within 72 hours'. Express shipping from 6 CNY. Ships from Shenzhen, Guangdong. No market stall: address is an office in Futian Street, Yiwu. The shop also sells unrelated goods (heaters, toys, tableware)."
+  },
+  {
+    "id": 108,
+    "platform": "Yiwugo",
+    "url": "https://www.yiwugo.com/product/detail/934547374.html",
+    "title_original": "M3蓝牙创意音箱 迷你便携小钢炮 智能无线收付款播放蓝牙音箱",
+    "title_en": "M3 mini portable aluminium Bluetooth speaker, can play payment-received announcements",
+    "category": "bluetooth_speaker",
+    "image": "images/108.jpg",
+    "material_en": "Aluminium",
+    "size": "48*48*33H",
+    "size_cm": [
+      8,
+      8,
+      6
+    ],
+    "weight_kg": 0.06,
+    "weight_includes_packaging": false,
+    "attributes": {
+      "model": "M3",
+      "channels": "1.0 (mono)",
+      "output_power": "1 x 3 W",
+      "frequency_response": "20 Hz - 20 kHz",
+      "bluetooth_version": "5.0",
+      "range": ">= 10 m",
+      "battery": "300 mAh",
+      "playtime": "2.5-3.5 h",
+      "colors": "Black, silver, blue, gold, red, pink",
+      "accessories": "USB charging cable, lanyard",
+      "gross_weight_with_packaging": "90 g",
+      "package_size": "12 x 10 x 4.55 cm",
+      "carton": "200 pcs, 46 x 37 x 45 cm, 18 kg net / 19 kg gross"
+    },
+    "moq": 200,
+    "price_tiers_cny": [
+      {
+        "min_qty": 200,
+        "price": 9.9
+      },
+      {
+        "min_qty": 2000,
+        "price": 8.9
+      },
+      {
+        "min_qty": 9999,
+        "price": 7.6
+      }
+    ],
+    "lead_time_days": 7,
+    "customizable": null,
+    "customization_options_en": null,
+    "supplier": {
+      "name_original": "义乌辉腾数码",
+      "name_en": "Yiwu Huiteng Digital",
+      "city": "Yiwu",
+      "badges": null,
+      "store_type": "yiwugo_physical_stall",
+      "seller_type": null,
+      "years_active": 15,
+      "taobao_credit_level": null,
+      "service_scores_5pt": null,
+      "positive_review_pct": null,
+      "repurchase_rate_pct": null,
+      "sales_count": null,
+      "sales_count_type": null
+    },
+    "counterfeit_risk": false,
+    "notes_en": "Size unit not stated next to '48*48*33H'; read as mm because the package is 12 x 10 x 4.55 cm. Weight 60 g is the unit weight (90 g with packaging). Lead time = shipping commitment 'ships within 7 days'. Shipping cost to be negotiated. Stall: Yiwu International Trade City District 2, Gate 40, 3F, Street 11, No. 18081A."
+  },
+  {
+    "id": 109,
+    "platform": "Yiwugo",
+    "url": "https://www.yiwugo.com/product/detail/985676826.html",
+    "title_original": "8001蓝牙音箱大音量跨境户外卡拉OK手提蓝牙音响麦克风超长续航",
+    "title_en": "8001 loud outdoor karaoke Bluetooth speaker with handle and microphone, long battery life",
+    "category": "bluetooth_speaker",
+    "image": "images/109.jpg",
+    "material_en": "ABS",
+    "size": "187.6*95*177.4",
+    "size_cm": [
+      35,
+      30,
+      45
+    ],
+    "weight_kg": 4.5,
+    "weight_includes_packaging": true,
+    "attributes": {
+      "brand": "OKOP",
+      "model": "KP-8001",
+      "waterproof_rating": "IPX6",
+      "battery": "4000-6000 mAh",
+      "frequency_response": "40 Hz - 20 kHz",
+      "signal_to_noise_ratio": ">= 70 dB",
+      "speakers": "2",
+      "range": "10 m",
+      "microphone": "Included (karaoke)",
+      "launch_date": "Spring 2026",
+      "main_sales_regions": "Japan, Korea, Africa, Europe, South America, Southeast Asia"
+    },
+    "moq": 1,
+    "price_tiers_cny": [
+      {
+        "min_qty": 1,
+        "price": 249.6
+      },
+      {
+        "min_qty": 8,
+        "price": 218.4
+      },
+      {
+        "min_qty": 1000,
+        "price": 208.0
+      }
+    ],
+    "lead_time_days": 2,
+    "customizable": null,
+    "customization_options_en": null,
+    "supplier": {
+      "name_original": "义乌市声帅电子科技有限公司",
+      "name_en": "Yiwu Shengshuai Electronic Technology Co., Ltd.",
+      "city": "Yiwu",
+      "badges": null,
+      "store_type": "yiwugo_physical_stall",
+      "seller_type": null,
+      "years_active": 15,
+      "taobao_credit_level": null,
+      "service_scores_5pt": null,
+      "positive_review_pct": null,
+      "repurchase_rate_pct": null,
+      "sales_count": null,
+      "sales_count_type": null
+    },
+    "counterfeit_risk": false,
+    "notes_en": "Price per set. Size given as 187.6*95*177.4 with no unit, so size_cm left null (likely mm). Page marks it as an export-only product that may not meet Chinese domestic standards. Shop notice: company founded in 2006, 20 years in telecom equipment. Lead time = shipping commitment 'ships within 48 hours'. Express shipping from 6.60 CNY. Ships from Jinhua, Zhejiang. Stall: Yiwu International Trade City District 2, Gate 42, 3F, Street 9, No. 18423."
+  },
+  {
+    "id": 110,
+    "platform": "1688",
+    "url": "https://detail.1688.com/offer/1043611628106.html",
+    "title_original": "厂家TPE瑜伽垫防滑加厚加宽减震跳绳舞蹈健身垫家用运动垫子代发",
+    "title_en": "Factory TPE yoga mat, non-slip, thick and wide, shock-absorbing fitness and dance mat, drop-shipping available",
+    "category": "yoga_mat",
+    "image": "images/110.jpg",
+    "material_en": "TPE",
+    "size": "183cm*61cm*5mm",
+    "size_cm": [
+      62,
+      14,
+      14
+    ],
+    "weight_kg": 0.9,
+    "weight_includes_packaging": true,
+    "attributes": {
+      "thickness_options": "5 / 7 / 9 mm",
+      "width_options": "61 cm (upgraded) / 80 cm (flagship)",
+      "included": "Strap; alignment lines; mesh bag on some variants",
+      "colors": "Purple, pink, grey",
+      "function": "Shock absorption",
+      "origin": "Jinhua, Zhejiang",
+      "main_downstream_platforms": "eBay, Amazon, Wish, AliExpress, independent sites, Lazada",
+      "main_sales_regions": "Africa, Europe, South America, Southeast Asia, North America, Northeast Asia, Middle East",
+      "brand": "None"
+    },
+    "moq": 1,
+    "price_tiers_cny": [
+      {
+        "min_qty": 1,
+        "price": 12.0
+      }
+    ],
+    "lead_time_days": 2,
+    "customizable": true,
+    "customization_options_en": "OEM/ODM (stated on the main product image)",
+    "supplier": {
+      "name_original": "永康市韵鄣工贸有限公司",
+      "name_en": "Yongkang Yunzhang Industry & Trade Co., Ltd.",
+      "city": "Yongkang",
+      "badges": [
+        "四星供应链"
+      ],
+      "store_type": null,
+      "seller_type": "factory",
+      "years_active": 1,
+      "taobao_credit_level": null,
+      "service_scores_5pt": null,
+      "positive_review_pct": 93.7,
+      "repurchase_rate_pct": 45.6,
+      "sales_count": 200,
+      "sales_count_type": "reviews"
+    },
+    "counterfeit_risk": false,
+    "notes_en": "Default variant 'upgraded' 183x61x5mm with strap and alignment lines: 12 CNY. Other variants: 61 cm wide 7mm 15, 9mm 17.5; with mesh bag 14 / 17 / 19.5; 80 cm wide 5mm 14, 7mm 17.5, 9mm 21; 80 cm with mesh bag 16 / 20.5 / 24.5. New-buyer price from 10 CNY. Package data lists 61x8x8 cm and 2010 g, which conflicts with the 550 g product weight. Product rating 4.7/5 from 200+ reviews (93.7% positive); AI selection index 4.3. Shop: quality pass rate 99.9%, fulfilment rate 99.5%, repurchase rate 45.6%. 9,200+ units sold. Seller type based on the title claim 厂家 (manufacturer); the company name says industry & trade (工贸). Lead time = 'ships within 48 hours'. Ships from Ji'an, Jiangxi. Shipping from 3.5 CNY. Badge 四星供应链 is the 1688 four-star supply-chain rating; product passed an official 1688 inspection on 10 Oct 2026."
+  },
+  {
+    "id": 111,
+    "platform": "1688",
+    "url": "https://detail.1688.com/offer/638329040040.html",
+    "title_original": "nbr瑜伽垫防滑加厚加宽加长女初学者家用男士运动舞蹈健身瑜伽垫",
+    "title_en": "NBR yoga mat, non-slip, extra thick, wide and long, for beginners and home fitness",
+    "category": "yoga_mat",
+    "image": "images/111.jpg",
+    "material_en": "NBR",
+    "size": "185*61cm, 10mm",
+    "size_cm": [
+      62,
+      18,
+      18
+    ],
+    "weight_kg": 1.1,
+    "weight_includes_packaging": true,
+    "attributes": {
+      "brand": "Langbisu (浪比速)",
+      "thickness_options": "10 / 15 / 20 mm",
+      "size_options": "185x61, 185x80, 185x90 cm",
+      "included": "Strap; mesh bag on some variants",
+      "pattern": "Striped",
+      "functions": "Portable, sweat-absorbing, shock absorption, balance training",
+      "origin": "Chuzhou, Anhui",
+      "main_downstream_platform": "Amazon",
+      "main_sales_regions": "Europe, South America, Southeast Asia, North America, Northeast Asia",
+      "licensable_own_brand": "Yes"
+    },
+    "moq": 1,
+    "price_tiers_cny": [
+      {
+        "min_qty": 1,
+        "price": 13.0
+      }
+    ],
+    "lead_time_days": null,
+    "customizable": true,
+    "customization_options_en": "NBR silk-screen logo/text +1 CNY per piece (MOQ 500); custom carton marks (MOQ 50); neutral packaging (MOQ 1)",
+    "supplier": {
+      "name_original": "天长市富利来健身器材科技有限公司",
+      "name_en": "Tianchang Fulilai Fitness Equipment Technology Co., Ltd.",
+      "city": "Tianchang",
+      "badges": [
+        "超级工厂",
+        "全球供",
+        "五星供应链"
+      ],
+      "store_type": null,
+      "seller_type": "factory",
+      "years_active": 19,
+      "taobao_credit_level": null,
+      "service_scores_5pt": null,
+      "positive_review_pct": null,
+      "repurchase_rate_pct": 46.7,
+      "sales_count": 1800,
+      "sales_count_type": "reviews"
+    },
+    "counterfeit_risk": false,
+    "notes_en": "Default variant 185x61 cm 10mm: 13 CNY, but it is labelled 内销专用 (for the Chinese domestic market only); the first export variant is 185x61 15mm at 19 CNY. Other variants: 185x61 20mm 30; 185x80 10/15/20mm 20/25/36; 185x90 15/20mm 28/41. New-buyer price from 12 CNY. Weight 470 g is the packed shipping weight of the default variant (spec table lists 1800 g, matching the 20mm version). 1,800+ positive reviews; 100,000+ units sold; product repurchase rate 26.69%. Shop: quality pass rate 99.8%, fulfilment rate 99.7%, repurchase rate 46.7%. No shipping-time promise shown. Ships from Chuzhou, Anhui; free shipping on the first order."
+  },
+  {
+    "id": 112,
+    "platform": "1688",
+    "url": "https://detail.1688.com/offer/973048561974.html",
+    "title_original": "源头工厂发货脉动1202蓝牙音响创意礼品户外防水桌面重低音炮插卡",
+    "title_en": "Source factory 1202 pulse-light Bluetooth speaker, gift item, desktop subwoofer with card slot",
+    "category": "bluetooth_speaker",
+    "image": "images/112.jpg",
+    "material_en": "Plastic",
+    "size": "77*77*155CM",
+    "size_cm": [
+      12,
+      10,
+      10
+    ],
+    "weight_kg": 0.3,
+    "weight_includes_packaging": true,
+    "attributes": {
+      "model": "1202",
+      "brand": "Unbranded (中性)",
+      "bluetooth_version": "5.3",
+      "rated_power": "5 W",
+      "battery": "500-800 mAh",
+      "waterproof": "Not waterproof (spec table)",
+      "frequency_response": "100 Hz - 20 kHz",
+      "signal_to_noise_ratio": ">= 75 dB",
+      "speakers": "1",
+      "range": "10 m",
+      "playback": "TF card",
+      "voice_prompt_options": "Chinese or English",
+      "packaging": "Individual color box, 12 x 12 x 7.2 cm",
+      "launch_date": "Autumn 2023"
+    },
+    "moq": 1,
+    "price_tiers_cny": [
+      {
+        "min_qty": 1,
+        "price": 7.5
+      },
+      {
+        "min_qty": 1000,
+        "price": 6.5
+      },
+      {
+        "min_qty": 5000,
+        "price": 6.3
+      }
+    ],
+    "lead_time_days": null,
+    "customizable": null,
+    "customization_options_en": null,
+    "supplier": {
+      "name_original": "东莞市造物集电子科技有限公司",
+      "name_en": "Dongguan Zaowuji Electronic Technology Co., Ltd.",
+      "city": "Dongguan",
+      "badges": [
+        "四星供应链"
+      ],
+      "store_type": null,
+      "seller_type": "factory",
+      "years_active": 2,
+      "taobao_credit_level": null,
+      "service_scores_5pt": null,
+      "positive_review_pct": null,
+      "repurchase_rate_pct": 34.3,
+      "sales_count": 60,
+      "sales_count_type": "reviews"
+    },
+    "counterfeit_risk": false,
+    "notes_en": "Size given as 77*77*155CM, which cannot be centimetres for a desktop speaker, so size_cm left null. Weight 300 g is the packed weight; spec table lists net weight 240 with no unit. The title says waterproof but the spec table says not waterproof. Chinese and English voice-prompt versions both 7.5 CNY. New-buyer price 5.50 CNY. 60+ positive reviews; 16,000+ units sold. Shop: quality pass rate 99.6%, fulfilment rate 98.6%, repurchase rate 34.3%. Seller type based on the title claim 源头工厂 (source factory). No shipping-time promise shown. Ships from Dongguan. Shipping from 3.5 CNY."
+  },
+  {
+    "id": 113,
+    "platform": "1688",
+    "url": "https://detail.1688.com/offer/1025845706597.html",
+    "title_original": "跨境厂家直供s100七彩灯光蓝牙小音箱可对联震撼音质桌面便携音响",
+    "title_en": "Factory-direct S100 small Bluetooth speaker with colorful lights, TWS pairing, portable desktop speaker",
+    "category": "bluetooth_speaker",
+    "image": "images/113.jpg",
+    "material_en": "ABS",
+    "size": "79*63",
+    "size_cm": [
+      10,
+      10,
+      8
+    ],
+    "weight_kg": 0.19,
+    "weight_includes_packaging": false,
+    "attributes": {
+      "model": "S100",
+      "brand": "Unbranded (中性)",
+      "bluetooth_version": "5.0",
+      "rated_power": "3 W",
+      "battery": "300-500 mAh",
+      "waterproof": "No",
+      "frequency_response": "100 Hz - 20 kHz",
+      "signal_to_noise_ratio": ">= 60 dB",
+      "speakers": "1",
+      "range": "10 m",
+      "features": "TWS stereo pairing, RGB lights, TF card, voice prompts",
+      "colors": "Transparent, fluorescent green, sakura pink",
+      "launch_date": "Autumn 2025"
+    },
+    "moq": 1,
+    "price_tiers_cny": [
+      {
+        "min_qty": 1,
+        "price": 7.3
+      },
+      {
+        "min_qty": 1000,
+        "price": 6.8
+      },
+      {
+        "min_qty": 2000,
+        "price": 6.5
+      }
+    ],
+    "lead_time_days": null,
+    "customizable": null,
+    "customization_options_en": null,
+    "supplier": {
+      "name_original": "东莞市权盛优品电子科技有限公司",
+      "name_en": "Dongguan Quansheng Youpin Electronic Technology Co., Ltd.",
+      "city": "Dongguan",
+      "badges": [
+        "三星供应链"
+      ],
+      "store_type": null,
+      "seller_type": "factory",
+      "years_active": 2,
+      "taobao_credit_level": null,
+      "service_scores_5pt": null,
+      "positive_review_pct": null,
+      "repurchase_rate_pct": 27.2,
+      "sales_count": 20,
+      "sales_count_type": "reviews"
+    },
+    "counterfeit_risk": false,
+    "notes_en": "Only the English voice-prompt version is in stock (Chinese version sold out). New-buyer price 5.30 CNY. Size '79*63' has no unit and only two dimensions, so size_cm left null. Weight 190 g is the net product weight; the package section lists 1000 g with no dimensions. Product shows a 1688 严选 (selected) tag and AI selection index 4.3. 20+ positive reviews; 14,000+ units sold on 1688 (59,000+ across platforms). Shop: quality pass rate 99.8%, fulfilment rate 98.3%, repurchase rate 27.2%. Seller type based on the title claim 厂家直供 (factory direct). No shipping-time promise shown. Ships from Dongguan."
   }
 ]

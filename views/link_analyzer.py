@@ -36,7 +36,7 @@ def _use_sample():
 
 def page_link():
     st.markdown(pagehero("Link analyzer", "Paste a link. Get the full picture.",
-                         "A listing from 1688, Taobao, JD or Pinduoduo: product, delivered price, trust score "
+                         "A listing from 1688, Taobao, JD or Yiwugo: product, delivered price, trust score "
                          "with all its metrics, and the supplier, exactly as in the search."), unsafe_allow_html=True)
     if S.pop("la_auto", False):               # a link typed in the home search box
         _analyze()
@@ -55,5 +55,6 @@ def page_link():
     p = get_product(S.pid) if S.view == "link" and S.pid else None
     if p:
         st.success(f"Found: {esc(p.get('title_en') or p.get('title_cn') or '')} on {p.get('platform')}.")
-        # same sections as the product page; trust compared with the whole catalog, like a search for it
-        render_detail(p, "catalog", trust_q="")
+        # same sections as the product page; trust compared with the listings of the same kind, exactly as
+        # a search for it (e.g. "desk lamp") would score it
+        render_detail(p, "catalog", trust_q=(p.get("category") or "").replace("_", " "))

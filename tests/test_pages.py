@@ -23,9 +23,9 @@ def test_home_sections(no_ai):
     for gone in ("Hackathon", "hackathon", "prototype", "sitefoot", "In our catalog", "catalog", "Rules-based",
                  "In all", "listings →", "demo"):
         assert gone not in t, gone
-    assert "Source smarter" not in t and "Yiwugo" not in t and "SourceScan" not in t and "Scoutr" in t
+    assert "Source smarter" not in t and "Pinduoduo" not in t and "SourceScan" not in t and "Scoutr" in t
     assert "Link paste" not in t and "Link analyzer" in t
-    for p in ("1688", "Taobao", "JD", "Pinduoduo"):
+    for p in ("1688", "Taobao", "JD", "Yiwugo"):
         assert f"<span class='market'>{p}</span>" in t
 
 
@@ -41,9 +41,9 @@ def test_trust_explained_changes_with_the_marketplace(no_ai):
     at = run_app({"view": "home"})
     t = page_text(at)
     assert at.session_state["mk_pick"] == "1688" and "Super factory" in t
-    at.segmented_control(key="mk_pick").set_value("Pinduoduo").run()
+    at.segmented_control(key="mk_pick").set_value("Yiwugo").run()
     t = page_text(at)
-    assert "Not shown on Pinduoduo" in t and "class='avail" not in t       # general rules, no data tags
+    assert "Physical stall in the Yiwu market = 70" in t and "class='avail" not in t   # no data tags
     at.segmented_control(key="mk_pick").set_value("JD").run()
     t = page_text(at)
     trust = t[t.index("Trust, explained"):t.index("Clear answers.")]
@@ -68,7 +68,7 @@ def test_link_analyzer_gives_the_same_page_as_the_search(no_ai):
                  "Why this score", "Seller facts", "How we score", "Contact the supplier"):
         assert part in t, part
     # the same trust score as in the search results (sales and prices compared with the same listings)
-    assert "Trust 64 · Good" in t and "Trust 64 · Good" in page_text(run_app({"view": "results", "q": "padel"}))
+    assert "Trust 60 · Good" in t and "Trust 60 · Good" in page_text(run_app({"view": "results", "q": "padel"}))
     # Taobao links are matched by item id, whatever the variant
     at.text_input(key="la_url").input("https://item.taobao.com/item.htm?id=988472666305&skuId=999")
     at.button(key="la_go").click().run()
@@ -114,11 +114,11 @@ def test_cards_show_photo_demo_label_and_counterfeit_warning(no_ai):
     assert t.count("class='demo-tag'") == sum(p["demo"] for p in PRODUCTS) == 9
     assert "src='app/static/images/1.jpg'" in t and "src='app/static/images/13.png'" in t
     assert t.count("⚠ Possible counterfeit") == 1
-    assert "Trust 25 · High risk" in t and "Trust 48 · Caution" in t
+    assert "Trust 26 · High risk" in t and "Trust 48 · Caution" in t
     # the product page shows the same score as the list (same search context), even after a reload
     detail = page_text(run_app({"view": "detail", "pid": "2", "q": "padel", "qty": "500"}))
     assert "Possible counterfeit brand" in detail and "(−30)" in detail and "demo data" in detail
-    assert "Trust 25 · High risk" in detail
+    assert "Trust 26 · High risk" in detail
     jd = page_text(run_app({"view": "detail", "pid": "6", "q": "padel", "qty": "500"}))
     assert "Trust 48 · Caution" in jd and "Price much lower than similar listings" in jd
 

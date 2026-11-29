@@ -132,6 +132,14 @@ COUNTRIES = {
 DUTY_RATES = {
     # rackets, HS 9506.59 ("other rackets", padel included)
     "padel_racket":      {"EU": 2.7, "UK": 2.0, "CH": 0.0, "NO": 0.0, "IS": 0.0, "US": 4.0},
+    # electric table lamps, HS 9405.21
+    "desk_lamp":         {"EU": 4.7, "UK": 2.0, "CH": 0.0, "NO": 0.0, "IS": 0.0, "US": 3.9},
+    # furniture (plastic, metal, bamboo), HS 9403
+    "shoe_rack":         {"EU": 0.0, "UK": 0.0, "CH": 0.0, "NO": 0.0, "IS": 0.0, "US": 0.0},
+    # exercise mats, HS 9506.91
+    "yoga_mat":          {"EU": 2.7, "UK": 2.0, "CH": 0.0, "NO": 0.0, "IS": 0.0, "US": 4.6},
+    # loudspeakers, HS 8518.22
+    "bluetooth_speaker": {"EU": 2.0, "UK": 2.0, "CH": 0.0, "NO": 0.0, "IS": 0.0, "US": 4.9},
     "bags":             {"EU": 3.7, "UK": 4.0, "CH": 0.0, "NO": 8.0, "IS": 0.0, "US": 6.3},
     "drinkware":         {"EU": 3.2, "UK": 2.0, "CH": 0.0, "NO": 0.0, "IS": 0.0, "US": 3.4},
     "sports":            {"EU": 2.7, "UK": 2.0, "CH": 0.0, "NO": 0.0, "IS": 0.0, "US": 4.6},
@@ -182,7 +190,9 @@ DOMESTIC_CHINA_CNY_PER_KG = 2.0     # supplier -> forwarder warehouse (real weig
 INSURANCE_PCT = 0.5                 # % of goods value
 
 # Box per unit when the listing gives no size (cm), so volume-billed freight is not underestimated
-TYPICAL_BOX_CM = {"padel_racket": (50, 28, 5)}            # racket in its cover, retail box
+TYPICAL_BOX_CM = {"padel_racket": (50, 28, 5),           # racket in its cover, retail box
+                  "desk_lamp": (35, 15, 10), "shoe_rack": (55, 28, 9),      # rack flat-packed
+                  "yoga_mat": (63, 15, 15), "bluetooth_speaker": (14, 12, 10)}  # mat rolled
 
 ESTIMATE_NOTE = ("Freight uses 2026 market averages (sea ≈ $155/m³, rail ≈ $190/m³, air ≈ $5/kg, express ≈ $10/kg, "
                  "door to door): a reliable estimate, but still an estimate — a forwarder quote depends on the "

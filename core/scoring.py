@@ -1,14 +1,14 @@
-"""Supplier trust score, 0-100, comparable across 1688, Taobao, JD and Pinduoduo.
+"""Supplier trust score, 0-100, comparable across 1688, Taobao, JD and Yiwugo.
 
 Pure Python, no AI: the catalog provides the raw fields;
 this module turns them into the score, following the team's rules exactly.
 
 Input per supplier (any field can be None):
-  platform              "1688" | "Taobao" | "JD" | "Pinduoduo"
+  platform              "1688" | "Taobao" | "JD" | "Yiwugo"
   badges                list of str, e.g. 诚信通, 实力商家, 超级工厂, 实地认证, 深度验厂
   store_type            tmall_flagship | tmall | taobao_enterprise | taobao_personal |
                         jd_self_operated | jd_flagship | jd_third_party |
-                        (none on Pinduoduo)
+                        yiwugo_physical_stall | yiwugo_online_only
   years_active          number
   taobao_credit_level   "3_hearts", "2_diamonds", "4_crowns", "gold_crown"
   service_scores_5pt    list of numbers on a 5-point scale
@@ -41,6 +41,7 @@ MIN_COVERAGE = 0.40
 # factory and a Taobao personal store with mediocre ratings lands in Caution, not High risk.
 MISSING_BASELINE = 50
 PRICE_FLAG_RATIO = 0.60
+WHOLESALE = {"1688", "Yiwugo"}           # no price red flag there
 PRICE_FLAG_POINTS = 10
 PRICE_FLAG_REASON = "Price much lower than similar listings on the same platform"
 COUNTERFEIT_POINTS = 30
@@ -61,7 +62,10 @@ STORE_TYPES = {
                "taobao_enterprise": (55, "Taobao enterprise store"), "taobao_personal": (30, "Taobao personal store")},
     "JD": {"jd_self_operated": (100, "JD self-operated"), "jd_flagship": (80, "JD flagship store"),
            "jd_third_party": (50, "JD third-party seller")},
-    # Pinduoduo listings show no store type: Verification is missing there
+    # Yiwugo: a physical booth in the Yiwu International Trade City can be visited and checked;
+    # an online-only shop cannot
+    "Yiwugo": {"yiwugo_physical_stall": (70, "Physical stall in the Yiwu market"),
+               "yiwugo_online_only": (40, "Online-only Yiwugo shop")},
 }
 
 
@@ -246,9 +250,9 @@ def score_supplier(f, peers_sales=None, peers_prices=None):
     weighted = sum(m["value"] * m["weight"] for m in available)
     final = (weighted + (100 - covered) * MISSING_BASELINE) / 100
 
-    # price red flag (not for 1688)
+    # price red flag (not on the wholesale markets 1688 and Yiwugo, where prices are far below retail)
     price = f.get("unit_price")
-    if (f.get("platform") != "1688" and price is not None and peers_prices is not None
+    if (f.get("platform") not in WHOLESALE and price is not None and peers_prices is not None
             and len(peers_prices) >= 3 and price < PRICE_FLAG_RATIO * median(peers_prices)):
         final -= PRICE_FLAG_POINTS
         result["penalties"].append(PRICE_FLAG_REASON)
@@ -319,26 +323,24 @@ def _cases():
     taobao_personal = score_supplier({"platform": "Taobao", "store_type": "taobao_personal",
                                       "taobao_credit_level": "2_hearts", "service_scores_5pt": [4.6],
                                       "seller_type": "trader"})
-    pdd_trader = score_supplier({"platform": "Pinduoduo", "years_active": 3, "service_scores_5pt": [4.6],
-                                 "seller_type": "trader"})
-    pdd_bare = score_supplier({"platform": "Pinduoduo", "years_active": 3})
-    return super_factory, jd_self, taobao_personal, pdd_trader, pdd_bare
+    stall = score_supplier({"platform": "Yiwugo", "store_type": "yiwugo_physical_stall", "years_active": 3})
+    online = score_supplier({"platform": "Yiwugo", "store_type": "yiwugo_online_only"})
+    return super_factory, jd_self, taobao_personal, stall, online
 
 
 def run_tests():
-    sf, jd, tb, pdd, personal = _cases()
+    sf, jd, tb, stall, online = _cases()
     assert sf["band"] == "Trusted" and sf["score"] == 92 and sf["coverage_pct"] == 100, sf
     # JD: 0.7 * 92.9 + 0.3 * 50 = 80 -> high score, below the fully documented 1688 factory
     assert jd["score"] == 80 and jd["band"] == "Trusted" and jd["score"] < sf["score"], jd
     assert jd["coverage_pct"] == 70
     # Taobao: (25*30 + 20*15 + 25*60 + 10*40 + 20*50) / 100 = 39.5 -> 40 = Caution (on the edge)
     assert tb["score"] == 40 and tb["band"] == "Caution", tb
-    # Pinduoduo trader (no store type -> Verification missing), 3 years, DSR 4.6:
-    # (20*60 + 25*60 + 10*40 + 45*50) / 100 = 53.5 -> 54, 55% covered
-    assert pdd["score"] == 54 and pdd["band"] == "Caution" and pdd["coverage_pct"] == 55, pdd
-    assert pdd["metrics"][0]["value"] is None
-    assert pdd["score"] < jd["score"] < sf["score"]
-    assert personal["score"] is None and personal["band"] == "Not enough data" and personal["coverage_pct"] == 20, personal
+    # Yiwugo stall, 3 years only: (25*70 + 20*60 + 55*50) / 100 = 57 -> Caution, only 45% covered
+    assert stall["score"] == 57 and stall["band"] == "Caution" and stall["coverage_pct"] == 45, stall
+    assert stall["score"] < jd["score"] < sf["score"]
+    # Yiwugo online-only shop and nothing else: 25% coverage -> no score
+    assert online["score"] is None and online["band"] == "Not enough data" and online["coverage_pct"] == 25, online
 
     # shared rules
     assert credit_value("gold_crown") == 100 and credit_value("2_diamonds") == 45 and credit_value("1_hearts") == 10
@@ -365,12 +367,12 @@ def run_tests():
          "counterfeit_risk": i == "c"} for i, p in (("a", 10), ("b", 10), ("c", 4))])
     assert flagged["c"]["penalties"] == [COUNTERFEIT_REASON, PRICE_FLAG_REASON]
     assert flagged["c"]["score"] == max(0, flagged["a"]["score"] - PRICE_FLAG_POINTS - COUNTERFEIT_POINTS)
-    return sf, jd, tb, pdd, personal
+    return sf, jd, tb, stall, online
 
 
 if __name__ == "__main__":
-    for label, r in zip(["1688 super factory", "JD self-operated", "Taobao personal", "PDD trader",
-                         "PDD 3 years only"], run_tests()):
+    for label, r in zip(["1688 super factory", "JD self-operated", "Taobao personal", "Yiwugo stall",
+                         "Yiwugo online only"], run_tests()):
         print(f"{label:20} score={r['score']!s:>4}  band={r['band']:16} coverage={r['coverage_pct']}%  "
               f"reasons={r['reasons']}")
     print("all scoring tests passed")

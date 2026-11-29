@@ -14,7 +14,7 @@ from views.faq import faq_html, metrics_html, rules_html
 
 STEPS = [
     ("Search across China",
-     "Find products from 1688, Taobao, JD and Pinduoduo in your own language, or paste a listing link into "
+     "Find products from 1688, Taobao, JD and Yiwugo in your own language, or paste a listing link into "
      "Link analyzer. We translate your words into the ones Chinese sellers use."),
     ("Compare products and suppliers",
      "Every result shows the photo, the final delivered price and the final trust score; open it for specs, "

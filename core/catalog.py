@@ -9,6 +9,7 @@ Streamlit at app/static/images/...; a missing photo gives a placeholder.
 """
 
 import json
+import math
 import os
 import re
 
@@ -16,13 +17,26 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data", "catalog_merged.json")
 STATIC = os.path.join(ROOT, "static")
 
-PLATFORMS = ["1688", "Taobao", "JD", "Pinduoduo"]
+PLATFORMS = ["1688", "Taobao", "JD", "Yiwugo"]
 SELLER_TYPES = ["factory", "brand_official", "authorized_store", "trader"]
 
 # category -> emoji + colour for the placeholder image
 CATEGORY_STYLE = {
     "padel_racket": ("🎾", "#DCE8F5"),
+    "desk_lamp": ("💡", "#FFF4CC"),
+    "shoe_rack": ("👟", "#E6E1F5"),
+    "yoga_mat": ("🧘", "#DDF0E4"),
+    "bluetooth_speaker": ("🔊", "#DCEBF7"),
     "unknown": ("📦", "#E0E0E0"),
+}
+
+# words buyers search with, per category (English + common Italian)
+CATEGORY_KEYWORDS = {
+    "padel_racket": "padel racket racquet paddle pala racchetta",
+    "desk_lamp": "desk lamp table lamp reading lamp led light lighting study lamp lampada scrivania",
+    "shoe_rack": "shoe rack shoe shelf shoe storage shoe organizer scarpiera portascarpe",
+    "yoga_mat": "yoga mat exercise mat fitness mat pilates mat tappetino",
+    "bluetooth_speaker": "bluetooth speaker wireless speaker portable speaker audio cassa altoparlante",
 }
 
 
@@ -51,7 +65,7 @@ def to_card(r):
         "url": r.get("url"),
         "title_en": r.get("title_en"),
         "title_cn": r.get("title_original"),
-        "keywords": "padel racket racquet paddle pala " + (r.get("material_en") or ""),
+        "keywords": CATEGORY_KEYWORDS.get(r.get("category"), "") + " " + (r.get("material_en") or ""),
         "category": r.get("category"),
         "image": r.get("image"),
         "picture": _image_url(r.get("image")),
@@ -94,10 +108,10 @@ def get_product(pid):
 
 
 def platform_from_url(url):
-    """The marketplace a listing link belongs to (products 8-10 are labelled Pinduoduo but link to 1688)."""
+    """The marketplace a listing link belongs to."""
     u = (url or "").lower()
     for key, name in [("1688.com", "1688"), ("taobao.com", "Taobao"), ("tmall.com", "Taobao"),
-                      ("jd.com", "JD"), ("pinduoduo.com", "Pinduoduo"), ("yangkeduo.com", "Pinduoduo")]:
+                      ("jd.com", "JD"), ("yiwugo.com", "Yiwugo")]:
         if key in u:
             return name
     return None
@@ -145,5 +159,7 @@ def search(query):
     if not results:
         return []
     best = max(h for h, _ in results)
-    # keep products that match at least half of the best hit count
-    return [p for h, p in results if h >= max(1, best / 2)]
+    # short queries ("desk lamp"): every word must match, so an "under-desk shoe rack" is not a lamp;
+    # longer ones: at least 60% of the best match
+    need = best if best <= 2 else math.ceil(best * 0.6)
+    return [p for h, p in results if h >= need]

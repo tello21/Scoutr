@@ -54,10 +54,18 @@ TOPICS = [
 GREETING = r"^\s*(hello|hi|hey|dear|good (morning|afternoon)|ciao|buongiorno|salve)\b"
 
 
+# category -> (Chinese name, Chinese measure word, English plural)
+ITEMS = {"padel_racket": ("板式网球拍", "支", "padel rackets"), "desk_lamp": ("台灯", "个", "desk lamps"),
+         "shoe_rack": ("鞋架", "个", "shoe racks"), "yoga_mat": ("瑜伽垫", "张", "yoga mats"),
+         "bluetooth_speaker": ("蓝牙音箱", "个", "Bluetooth speakers")}
+
+
 def _item(context):
-    en = (context.get("product_en") or "").lower()
+    if context.get("category") in ITEMS:
+        return ITEMS[context["category"]]
+    en = (context.get("product_en") or "").lower()       # older conversations: guess from the title
     if "racket" in en or "padel" in en:
-        return "板式网球拍", "支", "padel rackets"
+        return ITEMS["padel_racket"]
     return "产品", "件", "items"
 
 
@@ -229,8 +237,8 @@ def supplier_reply(history, p):
         return None
     if "nego" in found and "quote" in found:
         found.remove("quote")
-    unit = "支" if any(w in (p.get("product_zh") or "").lower() for w in ("球拍", "padel", "racket")) else "件"
-    m = re.search(r"订(\d+)[支件]|^.*?(\d+)[支件]的话", last)
+    unit = _item({"category": p.get("category"), "product_en": p.get("product_zh")})[1]
+    m = re.search(r"订(\d+)[支件个张]|^.*?(\d+)[支件个张]的话", last)
     qty = int(next(g for g in m.groups() if g)) if m else int(p.get("qty") or 500)
     moq, lead = p.get("moq") or 1, p.get("lead_time_days") or 15
     offer, floor = _offer(p), p.get("floor_price_cny")

@@ -15,7 +15,7 @@ METRICS = [
                  "only TrustPass = 40 · none = 0.", "yes"),
         "Taobao": ("Store type.", "Tmall flagship = 100 · Tmall = 85 · enterprise = 55 · personal = 30.", "some"),
         "JD": ("Store type.", "JD self-operated = 100 · flagship = 80 · third-party = 50.", "yes"),
-        "Pinduoduo": ("Not shown on Pinduoduo.", "Always counts as 50.", "no"),
+        "Yiwugo": ("Stall type.", "Physical stall in the Yiwu market = 70 · online-only shop = 40.", "yes"),
     }),
     ("Track record", 20, {
         "1688": ("Years on the platform.", "1 year = 25 · 3 = 60 · 5 = 80 · 8+ = 100.", "yes"),
@@ -23,7 +23,7 @@ METRICS = [
                    "Hearts = 10-30 · diamonds = 40-60 · crowns = 70-90 · gold crown = 100; averaged with years.",
                    "some"),
         "JD": ("Years, when shown.", "1 year = 25 · 3 = 60 · 5 = 80 · 8+ = 100.", "some"),
-        "Pinduoduo": ("Years, when shown.", "1 year = 25 · 3 = 60 · 5 = 80 · 8+ = 100.", "some"),
+        "Yiwugo": ("Years in business.", "1 year = 25 · 3 = 60 · 5 = 80 · 8+ = 100.", "yes"),
     }),
     ("Customer satisfaction", 25, {
         "1688": ("Service scores out of 5, and positive reviews when shown.",
@@ -31,35 +31,36 @@ METRICS = [
         "Taobao": ("Store rating out of 5.", "4.0 = 0 · 4.5 = 50 · 5.0 = 100.", "yes"),
         "JD": ("Positive reviews and store score.", "90% = 0 · 100% = 100; score 4.0 = 0 · 5.0 = 100; "
                "both = the average.", "yes"),
-        "Pinduoduo": ("Store rating and positive reviews, when shown.",
-                      "4.0 = 0 · 5.0 = 100; 90% = 0 · 100% = 100.", "some"),
+        "Yiwugo": ("Shop rating out of 5, when shown.", "4.0 = 0 · 4.5 = 50 · 5.0 = 100.", "no"),
     }),
     ("Loyalty", 10, {
         "1688": ("Repurchase rate.", "0% = 0 · 25% = 50 · 50%+ = 100.", "yes"),
         "Taobao": ("Repurchase rate, rarely shown.", "Usually counts as 50.", "no"),
         "JD": ("Repurchase rate, not shown.", "Counts as 50.", "no"),
-        "Pinduoduo": ("Repurchase rate, when shown.", "0% = 0 · 25% = 50 · 50%+ = 100.", "some"),
+        "Yiwugo": ("Repurchase rate, rarely shown.", "Usually counts as 50.", "no"),
     }),
     ("Seller type", 10, {
         "1688": ("Factory or trader.", "Factory = 100 · authorized = 70 · trader = 40.", "yes"),
         "Taobao": ("Brand, authorized or reseller.", "Brand official = 100 · authorized = 70 · trader = 40.", "some"),
         "JD": ("Brand, authorized or reseller.", "Brand official (incl. self-operated) = 100 · authorized = 70 · "
                "trader = 40.", "yes"),
-        "Pinduoduo": ("Factory or trader.", "Factory = 100 · authorized = 70 · trader = 40.", "some"),
+        "Yiwugo": ("Factory or trader.", "Factory = 100 · authorized = 70 · trader = 40.", "some"),
     }),
     ("Sales traction", 10, {
         "1688": ("Orders.", "Rank among the 1688 results in your search: 1st of 3 = 83 · 2nd = 50 · "
                  "3rd = 17.", "yes"),
         "Taobao": ("Orders.", "Rank among the Taobao results in your search.", "yes"),
         "JD": ("Reviews (JD hides sales).", "Rank among the JD results in your search.", "yes"),
-        "Pinduoduo": ("Orders.", "Rank among the Pinduoduo results in your search.", "yes"),
+        "Yiwugo": ("Reviews (units sold are counted differently).", "Rank among the Yiwugo results in your "
+                   "search.", "yes"),
     }),
 ]
 PLATFORM_NOTE = {
     "1688": "Factory marketplace with the richest seller data. No price red flag: factory prices are low.",
     "Taobao": "Retail marketplace: Tmall or Taobao store, seller credit, ratings.",
     "JD": "Retail marketplace: self-operated or third-party stores, strong review data.",
-    "Pinduoduo": "Group-buying marketplace: no store type, so Verification is always missing.",
+    "Yiwugo": "Online shop window of the Yiwu wholesale market: stalls you can visit, small MOQs. No price red "
+              "flag: wholesale prices are low.",
 }
 AVAIL = {"yes": ("Shown", "yes"), "some": ("Sometimes shown", "some"), "no": ("Usually missing → 50", "no")}
 
@@ -71,7 +72,7 @@ RULES = [
      "A signal the listing doesn't show counts as 50 (average), so a seller with little data can't reach the top. "
      "If the signals we have cover less than 40% of the weights, there is no score: “Not enough data”."),
     ("Red flags cost points",
-     "Price under 60% of the median of the same platform in your search: −10 (not on 1688). Product photo showing "
+     "Price under 60% of the median of the same platform in your search: −10 (not on the wholesale markets 1688 and Yiwugo). Product photo showing "
      "a different brand than the title: −30, shown first on the card."),
     ("No false guarantees",
      "A score is a summary of public data, not an inspection or a certification. Bands: Trusted 80+, Good 60-79, "
@@ -90,9 +91,9 @@ HOW_WE_SCORE = [
      "the top but are not punished as bad either. If the signals we have cover less than 40% of "
      "the weights, we don't show a score at all: you see “Not enough data” and the list of what is missing."),
     ("What is the price red flag?",
-     "On Taobao, JD and Pinduoduo, if a product costs less than 60% of the median price of the results "
-     "from the same platform in your search, we remove 10 points and say why: prices that low are a common "
-     "sign of a problem. It isn't applied to 1688, where factory prices are often far below retail."),
+     "On Taobao and JD, if a product costs less than 60% of the median price of the results from the same "
+     "platform in your search, we remove 10 points and say why: prices that low are a common sign of a problem. "
+     "It isn't applied to the wholesale markets 1688 and Yiwugo, where prices are often far below retail."),
     ("What if the brand looks counterfeit?",
      "If the product photo shows a different brand than the title (for example a well-known racket brand in "
      "the photo and another name in the title), the listing may use a brand without permission. We remove "
@@ -113,7 +114,7 @@ FAQ = [
      "It brings listings from Chinese marketplaces, a trust score for every seller, the delivered price to your "
      "country, translated chat with the supplier and a checkout into one journey for European buyers."),
     ("Which marketplaces can I compare?",
-     "1688, Taobao, JD and Pinduoduo: every result shows the delivered price to your country and the seller's "
+     "1688, Taobao, JD and Yiwugo: every result shows the delivered price to your country and the seller's "
      "trust score, so listings from different marketplaces can be compared side by side."),
     ("How does the search work?",
      "Type what you need in any language. With the AI on, we rewrite it into the words Chinese sellers use in "

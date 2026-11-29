@@ -1,5 +1,5 @@
 """AI query planner: turns a search in any European language into the query a
-Chinese buyer would type on 1688 / Taobao / JD / Pinduoduo.
+Chinese buyer would type on 1688 / Taobao / JD / Yiwugo.
 
 Based on a colleague's translation agent, reduced to the part that improves
 results. It never invents data: when the AI is not available it returns
@@ -9,7 +9,7 @@ results. It never invents data: when the AI is not available it returns
 from core.ai import ask
 
 SYSTEM_PROMPT = """You help European buyers search Chinese B2B and retail marketplaces \
-(1688, Taobao, JD, Pinduoduo).
+(1688, Taobao, JD, Yiwugo).
 
 Given a product search written in any European language:
 1. Detect the language.

@@ -8,12 +8,20 @@ from core.supplier_score import trust_for, trust_for_search
 
 # ---------------------------------------------------------------- catalog
 def test_catalog_maps_the_team_file():
-    assert len(PRODUCTS) == 13 and [p["id"] for p in PRODUCTS] == [str(i) for i in range(1, 14)]
+    # 13 padel rackets + 10 desk lamps + 10 shoe racks + 6 yoga mats + 7 Bluetooth speakers, unique ids
+    assert len(PRODUCTS) == 46 and len({p["id"] for p in PRODUCTS}) == 46
+    from collections import Counter
+    assert Counter(p["category"] for p in PRODUCTS) == {"padel_racket": 13, "desk_lamp": 10, "shoe_rack": 10,
+                                                        "yoga_mat": 6, "bluetooth_speaker": 7}
+    assert {p["platform"] for p in PRODUCTS} == {"1688", "Taobao", "JD", "Yiwugo"}       # no Pinduoduo
+    assert all(p["picture"] and p["weight_kg"] and p["size_cm"] for p in PRODUCTS if int(p["id"]) > 13)
     p1 = get_product(1)
     assert p1["tiers"] == [(2, 140.0), (50, 128.0), (200, 115.0)] and p1["production_days"] == 30
     assert p1["supplier"]["badges_cn"] == ["诚信通", "超级工厂"] and p1["demo"] is True
     assert get_product("6")["demo"] is False and get_product("2")["counterfeit_risk"] is True
-    assert {p["platform"] for p in PRODUCTS if p["id"] in ("8", "9", "10")} == {"Pinduoduo"}
+    assert {p["platform"] for p in PRODUCTS if p["id"] in ("8", "9", "10")} == {"1688"}     # their links are 1688
+    assert "Pinduoduo" not in get_product("8")["notes"]
+    assert get_product("27")["category"] == "shoe_rack" and get_product("27")["picture"] == "app/static/images/27.jpg"
     assert p1["picture"] == "app/static/images/1.jpg"
     assert get_product("7")["customisation"] == "Not offered"           # customizable: false
 
@@ -28,14 +36,17 @@ def test_missing_photo_gives_placeholder():
 
 
 def test_search_whole_words():
-    assert [p["id"] for p in search("beginner")] == ["12"]
+    assert [p["id"] for p in search("beginner")] == ["12", "102", "111"]             # a racket and two mats
+    assert {p["category"] for p in search("desk lamp")} == {"desk_lamp"} and len(search("desk lamp")) == 10
+    assert len(search("scarpiera")) == 10 and len(search("bluetooth speaker")) == 7
     assert len(search("padel rackets")) == 13
     assert search("laptop") == []
     assert len(search("")) == len(PRODUCTS)
 
 
 def test_listing_links_name_their_marketplace():
-    assert platform_from_url(get_product("8")["url"]) == "1688"          # labelled Pinduoduo, links to 1688
+    assert platform_from_url(get_product("8")["url"]) == "1688"
+    assert platform_from_url(get_product("24")["url"]) == "Yiwugo"
     assert platform_from_url("https://item.taobao.com/item.htm?id=1") == "Taobao"
     assert platform_from_url("https://item.jd.com/1.html") == "JD" and platform_from_url("") is None
 
@@ -90,23 +101,24 @@ def test_scoring_spec_cases():
 def test_trust_for_the_padel_catalog():
     """Every supplier scored as one search (as on the results page), the team's catalog."""
     from core.scoring import COUNTERFEIT_REASON, PRICE_FLAG_REASON
-    res = trust_for_search([(p, P.delivered(p, 500, "Italy", "EUR")["unit_cny"]) for p in PRODUCTS])
+    padel = search("padel")
+    res = trust_for_search([(p, P.delivered(p, 500, "Italy", "EUR")["unit_cny"]) for p in padel])
     got = {pid: (r["score"], r["band"]) for pid, r in res.items()}
-    assert got == {"1": (93, "Trusted"), "2": (25, "High risk"), "3": (71, "Good"), "4": (56, "Caution"),
-                   "5": (67, "Good"), "6": (48, "Caution"), "7": (27, "High risk"), "8": (64, "Good"),
-                   "9": (43, "Caution"), "10": (40, "Caution"), "11": (None, "Not enough data"),
+    assert got == {"1": (93, "Trusted"), "2": (26, "High risk"), "3": (73, "Good"), "4": (56, "Caution"),
+                   "5": (67, "Good"), "6": (48, "Caution"), "7": (27, "High risk"), "8": (60, "Good"),
+                   "9": (29, "High risk"), "10": (26, "High risk"), "11": (None, "Not enough data"),
                    "12": (None, "Not enough data"), "13": (None, "Not enough data")}
     # sales traction says what the number is (JD shows reviews) and ranks it within the platform
     assert res["4"]["metrics"][5]["reason"] == "4 reviews · #3 of 3 JD results in this search"
-    assert res["1"]["metrics"][5]["reason"] == "2,350 orders · #1 of 4 1688 results in this search"
+    assert res["1"]["metrics"][5]["reason"] == "2,350 orders · #1 of 7 1688 results in this search"
     assert res["2"]["reasons"][0] == COUNTERFEIT_REASON                  # counterfeit: first reason, -30
     assert res["6"]["penalties"] == [PRICE_FLAG_REASON]                  # 298 < 60% of the JD median
-    assert res["8"]["penalties"] == [PRICE_FLAG_REASON] and res["8"]["metrics"][0]["value"] is None  # Pinduoduo
+    assert not res["8"]["penalties"] and res["8"]["metrics"][0]["value"] == 0        # 1688, no badge
     assert not res["7"]["penalties"]                                     # no price flag on 1688
     alone = trust_for(get_product("2"), 125)          # alone: sales on the log scale, same counterfeit rule
     assert alone["penalties"] == [COUNTERFEIT_REASON] and alone["band"] == "High risk"
     # a listing that only tells the shop name: not enough data, no neutral-looking number
-    bare = trust_for({"id": "x", "platform": "Pinduoduo", "supplier": {"name": "某店"}})
+    bare = trust_for({"id": "x", "platform": "Yiwugo", "supplier": {"name": "某店"}})
     assert bare["score"] is None and bare["band"] == "Not enough data"
 
 
@@ -146,3 +158,18 @@ def test_freight_is_billed_like_real_forwarders():
     one = P.compare_modes(p, 1, "Italy", "EUR")
     assert one[0]["mode"] == "express" and one[0]["shipping"] < 50                       # one parcel ~ €35
     assert "estimate" in P.ESTIMATE_NOTE
+
+
+def test_new_categories_work_end_to_end():
+    """Lamps, shoe racks, mats and speakers: delivered price with duty, Yiwugo trust rules, full links."""
+    from core.catalog import find_by_url
+    from core.scoring import STORE_TYPES
+    lamp, rack, mat = get_product("14"), get_product("27"), get_product("101")
+    assert P.delivered(lamp, 500, "Italy", "EUR")["duty_pct"] == 4.7                 # lamps, EU
+    assert P.delivered(rack, 500, "Italy", "EUR")["duty_pct"] == 0.0                 # furniture, EU
+    assert P.delivered(mat, 500, "Italy", "EUR")["total"] is not None
+    assert STORE_TYPES["Yiwugo"]["yiwugo_physical_stall"][0] == 70
+    assert trust_for(mat, 8.5)["metrics"][0]["reason"] == "Physical stall in the Yiwu market"
+    # share links were replaced by the real listing addresses, so the Link analyzer finds them
+    assert lamp["url"] == "https://detail.1688.com/offer/1061421085910.html"
+    assert find_by_url("https://item.taobao.com/item.htm?id=711431372352&spm=x")["id"] == "19"
