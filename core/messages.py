@@ -128,7 +128,7 @@ def translate_outgoing(text_en, tone, context):
             name, int(context.get("quantity") or 1), context.get("destination") or "", context.get("listed_moq")))
         if demo:
             return demo, None
-        return None, ("no API key configured. In demo mode, write about price, MOQ, sample, logo, packaging, "
+        return None, ("no API key configured. Without it, write about price, MOQ, sample, logo, packaging, "
                       "colour, lead time, shipping, payment, certificates, stock or specs")
     system = f"""You turn a European buyer's chat message into the message a Chinese supplier on
 1688 / Taobao / JD should receive. The buyer may write in English or any European language.
